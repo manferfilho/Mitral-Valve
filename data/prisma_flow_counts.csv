@@ -1,0 +1,28 @@
+item,description,n
+identified_february_pubmed,"Records from PubMed, search of 23 February 2026",888
+identified_february_embase,"Records from Embase, search of 23 February 2026",1057
+identified_february_central,"Records from Cochrane CENTRAL, search of 23 February 2026",165
+identified_august_new,New records of the search of 22 August 2026,69
+duplicates_library,Duplicates removed when the February records were merged,321
+duplicates_selection,"Duplicates found later, during selection",71
+screened,Records screened on title and abstract,1787
+excluded_screening,Records excluded on title and abstract,1421
+sought,Reports sought for retrieval,366
+not_retrieved,Reports not retrieved,29
+assessed,Reports read in full,337
+excluded_reports,Reports excluded after full-text reading,314
+excluded_no_original_data,No original patient data,39
+excluded_case_report,Case report,80
+excluded_children_animal_laboratory,"Pediatric-only, animal or in vitro",1
+excluded_no_af_ablation_with_pvi,Not AF ablation with PVI,84
+undecided_no_af_ablation_with_pvi,"Of these, reports whose eligibility could not be decided",1
+excluded_no_mechanical_mitral,No mechanical mitral prosthesis,70
+excluded_no_usable_data,No extractable mechanical-mitral data,40
+undecided_no_usable_data,"Of these, reports whose eligibility could not be decided",10
+included_studies,Studies included,15
+included_reports,Reports of the included studies,23
+citation_identified,Citation searching: records identified,239
+citation_sought,Citation searching: reports sought,14
+citation_not_retrieved,Citation searching: reports not retrieved,3
+citation_excluded,Citation searching: reports read in full and excluded,11
+citation_added,Citation searching: studies added,0

@@ -1,0 +1,3 @@
+study,comparison,hazard_ratio,ci_lower,ci_upper,p_value,adjusted_for,place_in_report
+Bai 2014,Standard PVAI vs extended PVAI + non-PV trigger elimination,3.67,1.32,10.25,0.013,"Gender, AF type, LA size","p. 831 (PDF p. 8), text"
+Liu 2025,Persistent AF as recurrence predictor,1.83,1.00,3.33,0.049,Age and hypertension,"p. 5, Table 3"

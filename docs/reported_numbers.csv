@@ -1,0 +1,876 @@
+place,item,printed_value,output_file,row,column
+Supplementary Table S15,"Repeat ablation in prosthesis groups, main (Bai 2014 used; Cheng 2026 included)",134,prosthesis_group_results.csv,repeat_main,events
+Supplementary Table S15,"Repeat ablation in prosthesis groups, main (Bai 2014 used; Cheng 2026 included)",305,prosthesis_group_results.csv,repeat_main,patients
+Supplementary Table S15,"Repeat ablation in prosthesis groups, main (Bai 2014 used; Cheng 2026 included)",5,prosthesis_group_results.csv,repeat_main,k
+Supplementary Table S15,"Repeat ablation in prosthesis groups, main (Bai 2014 used; Cheng 2026 included)",34.7,prosthesis_group_results.csv,repeat_main,estimate
+Supplementary Table S15,"Repeat ablation in prosthesis groups, main (Bai 2014 used; Cheng 2026 included)",18.6,prosthesis_group_results.csv,repeat_main,ci_lower
+Supplementary Table S15,"Repeat ablation in prosthesis groups, main (Bai 2014 used; Cheng 2026 included)",55.3,prosthesis_group_results.csv,repeat_main,ci_upper
+Supplementary Table S15,"Repeat ablation in prosthesis groups, main (Bai 2014 used; Cheng 2026 included)",89.8,prosthesis_group_results.csv,repeat_main,i2
+Supplementary Table S15,"Repeat ablation in prosthesis groups, main (Bai 2014 used; Cheng 2026 included)",2.2,prosthesis_group_results.csv,repeat_main,prediction_lower
+Supplementary Table S15,"Repeat ablation in prosthesis groups, main (Bai 2014 used; Cheng 2026 included)",92.7,prosthesis_group_results.csv,repeat_main,prediction_upper
+Supplementary Table S15,"t-based interval (metafor GLMM, t test; added)",34.7,prosthesis_group_results.csv,repeat_main,estimate
+Supplementary Table S15,"t-based interval (metafor GLMM, t test; added)",13.8,prosthesis_group_results.csv,repeat_main,t_lower
+Supplementary Table S15,"t-based interval (metafor GLMM, t test; added)",63.8,prosthesis_group_results.csv,repeat_main,t_upper
+Supplementary Table S15,"Profile-likelihood interval (adaptive Gauss-Hermite, 7 nodes; added)",34.7,prosthesis_group_results.csv,repeat_main,estimate
+Supplementary Table S15,"Profile-likelihood interval (adaptive Gauss-Hermite, 7 nodes; added)",15.4,prosthesis_group_results.csv,repeat_main,profile_lower
+Supplementary Table S15,"Profile-likelihood interval (adaptive Gauss-Hermite, 7 nodes; added)",59.1,prosthesis_group_results.csv,repeat_main,profile_upper
+Supplementary Table S15,Leave out Cheng 2026,122,prosthesis_group_results.csv,repeat_no_cheng,events
+Supplementary Table S15,Leave out Cheng 2026,245,prosthesis_group_results.csv,repeat_no_cheng,patients
+Supplementary Table S15,Leave out Cheng 2026,4,prosthesis_group_results.csv,repeat_no_cheng,k
+Supplementary Table S15,Leave out Cheng 2026,39.3,prosthesis_group_results.csv,repeat_no_cheng,estimate
+Supplementary Table S15,Leave out Cheng 2026,20.0,prosthesis_group_results.csv,repeat_no_cheng,ci_lower
+Supplementary Table S15,Leave out Cheng 2026,62.7,prosthesis_group_results.csv,repeat_no_cheng,ci_upper
+Supplementary Table S15,Leave out Cheng 2026,90.0,prosthesis_group_results.csv,repeat_no_cheng,i2
+Supplementary Table S15,"Restricted to lower-concern results (Hussein, Deng)",39,prosthesis_group_results.csv,repeat_lower_concern,events
+Supplementary Table S15,"Restricted to lower-concern results (Hussein, Deng)",110,prosthesis_group_results.csv,repeat_lower_concern,patients
+Supplementary Table S15,"Restricted to lower-concern results (Hussein, Deng)",2,prosthesis_group_results.csv,repeat_lower_concern,k
+Supplementary Table S15,"Restricted to lower-concern results (Hussein, Deng)",35.5,prosthesis_group_results.csv,repeat_lower_concern,crude_percent
+Supplementary Table S15,"Restricted to lower-concern results (Hussein, Deng)",26.6,prosthesis_group_results.csv,repeat_lower_concern,exact_lower
+Supplementary Table S15,"Restricted to lower-concern results (Hussein, Deng)",45.1,prosthesis_group_results.csv,repeat_lower_concern,exact_upper
+Supplementary Table S15,Leave out Hussein 2011,105,prosthesis_group_results.csv,repeat_no_hussein,events
+Supplementary Table S15,Leave out Hussein 2011,224,prosthesis_group_results.csv,repeat_no_hussein,patients
+Supplementary Table S15,Leave out Hussein 2011,4,prosthesis_group_results.csv,repeat_no_hussein,k
+Supplementary Table S15,Leave out Hussein 2011,34.1,prosthesis_group_results.csv,repeat_no_hussein,estimate
+Supplementary Table S15,Leave out Hussein 2011,15.0,prosthesis_group_results.csv,repeat_no_hussein,ci_lower
+Supplementary Table S15,Leave out Hussein 2011,60.1,prosthesis_group_results.csv,repeat_no_hussein,ci_upper
+Supplementary Table S15,Leave out Hussein 2011,90.2,prosthesis_group_results.csv,repeat_no_hussein,i2
+Supplementary Table S15,Both Bai 2014 and Lakkireddy 2011,151,prosthesis_group_results.csv,repeat_both_reports,events
+Supplementary Table S15,Both Bai 2014 and Lakkireddy 2011,355,prosthesis_group_results.csv,repeat_both_reports,patients
+Supplementary Table S15,Both Bai 2014 and Lakkireddy 2011,6,prosthesis_group_results.csv,repeat_both_reports,k
+Supplementary Table S15,Both Bai 2014 and Lakkireddy 2011,34.7,prosthesis_group_results.csv,repeat_both_reports,estimate
+Supplementary Table S15,Both Bai 2014 and Lakkireddy 2011,20.8,prosthesis_group_results.csv,repeat_both_reports,ci_lower
+Supplementary Table S15,Both Bai 2014 and Lakkireddy 2011,51.8,prosthesis_group_results.csv,repeat_both_reports,ci_upper
+Supplementary Table S15,Both Bai 2014 and Lakkireddy 2011,88.0,prosthesis_group_results.csv,repeat_both_reports,i2
+Supplementary Table S15,Both Bai 2014 and Lakkireddy 2011,4.3,prosthesis_group_results.csv,repeat_both_reports,prediction_lower
+Supplementary Table S15,Both Bai 2014 and Lakkireddy 2011,86.2,prosthesis_group_results.csv,repeat_both_reports,prediction_upper
+Supplementary Table S15,Both Bai 2014 and Lakkireddy 2011,17.5,prosthesis_group_results.csv,repeat_both_reports,t_lower
+Supplementary Table S15,Both Bai 2014 and Lakkireddy 2011,57.2,prosthesis_group_results.csv,repeat_both_reports,t_upper
+Supplementary Table S15,Both Bai 2014 and Lakkireddy 2011,18.4,prosthesis_group_results.csv,repeat_both_reports,profile_lower
+Supplementary Table S15,Both Bai 2014 and Lakkireddy 2011,54.2,prosthesis_group_results.csv,repeat_both_reports,profile_upper
+Supplementary Table S15,Both Bai 2014 and Lakkireddy 2011; without Cheng,38.4,prosthesis_group_results.csv,repeat_both_no_cheng,estimate
+Supplementary Table S15,Both Bai 2014 and Lakkireddy 2011; without Cheng,22.5,prosthesis_group_results.csv,repeat_both_no_cheng,ci_lower
+Supplementary Table S15,Both Bai 2014 and Lakkireddy 2011; without Cheng,57.3,prosthesis_group_results.csv,repeat_both_no_cheng,ci_upper
+Supplementary Table S15,Both Bai 2014 and Lakkireddy 2011; without Cheng,139,prosthesis_group_results.csv,repeat_both_no_cheng,events
+Supplementary Table S15,Both Bai 2014 and Lakkireddy 2011; without Cheng,295,prosthesis_group_results.csv,repeat_both_no_cheng,patients
+Supplementary Table S15,Both Bai 2014 and Lakkireddy 2011; lower concern,35.0,prosthesis_group_results.csv,repeat_both_lower_concern,estimate
+Supplementary Table S15,Both Bai 2014 and Lakkireddy 2011; lower concern,28.0,prosthesis_group_results.csv,repeat_both_lower_concern,ci_lower
+Supplementary Table S15,Both Bai 2014 and Lakkireddy 2011; lower concern,42.7,prosthesis_group_results.csv,repeat_both_lower_concern,ci_upper
+Supplementary Table S15,Both Bai 2014 and Lakkireddy 2011; lower concern,56,prosthesis_group_results.csv,repeat_both_lower_concern,events
+Supplementary Table S15,Both Bai 2014 and Lakkireddy 2011; lower concern,160,prosthesis_group_results.csv,repeat_both_lower_concern,patients
+Supplementary Table S15,Leave out Lang 2005,130,prosthesis_group_results.csv,repeat_no_lang,events
+Supplementary Table S15,Leave out Lang 2005,279,prosthesis_group_results.csv,repeat_no_lang,patients
+Supplementary Table S15,Leave out Lang 2005,4,prosthesis_group_results.csv,repeat_no_lang,k
+Supplementary Table S15,Leave out Lang 2005,40.2,prosthesis_group_results.csv,repeat_no_lang,estimate
+Supplementary Table S15,Leave out Lang 2005,21.9,prosthesis_group_results.csv,repeat_no_lang,ci_lower
+Supplementary Table S15,Leave out Lang 2005,61.8,prosthesis_group_results.csv,repeat_no_lang,ci_upper
+Supplementary Table S15,Leave out Lang 2005,90.4,prosthesis_group_results.csv,repeat_no_lang,i2
+Supplementary Table S15,Leave out Deng 2015,124,prosthesis_group_results.csv,repeat_no_deng,events
+Supplementary Table S15,Leave out Deng 2015,276,prosthesis_group_results.csv,repeat_no_deng,patients
+Supplementary Table S15,Leave out Deng 2015,4,prosthesis_group_results.csv,repeat_no_deng,k
+Supplementary Table S15,Leave out Deng 2015,34.5,prosthesis_group_results.csv,repeat_no_deng,estimate
+Supplementary Table S15,Leave out Deng 2015,15.6,prosthesis_group_results.csv,repeat_no_deng,ci_lower
+Supplementary Table S15,Leave out Deng 2015,60.0,prosthesis_group_results.csv,repeat_no_deng,ci_upper
+Supplementary Table S15,Leave out Deng 2015,92.5,prosthesis_group_results.csv,repeat_no_deng,i2
+Supplementary Table S15,Leave out Bai 2014,55,prosthesis_group_results.csv,repeat_no_bai,events
+Supplementary Table S15,Leave out Bai 2014,196,prosthesis_group_results.csv,repeat_no_bai,patients
+Supplementary Table S15,Leave out Bai 2014,4,prosthesis_group_results.csv,repeat_no_bai,k
+Supplementary Table S15,Leave out Bai 2014,26.9,prosthesis_group_results.csv,repeat_no_bai,estimate
+Supplementary Table S15,Leave out Bai 2014,18.9,prosthesis_group_results.csv,repeat_no_bai,ci_lower
+Supplementary Table S15,Leave out Bai 2014,36.7,prosthesis_group_results.csv,repeat_no_bai,ci_upper
+Supplementary Table S15,Leave out Bai 2014,41.9,prosthesis_group_results.csv,repeat_no_bai,i2
+Supplementary Table S15,Cheng 2026 alone,12,prosthesis_group_results.csv,repeat_cheng_alone,events
+Supplementary Table S15,Cheng 2026 alone,60,prosthesis_group_results.csv,repeat_cheng_alone,patients
+Supplementary Table S15,Cheng 2026 alone,1,prosthesis_group_results.csv,repeat_cheng_alone,k
+Supplementary Table S15,Cheng 2026 alone,20.0,prosthesis_group_results.csv,repeat_cheng_alone,crude_percent
+Supplementary Table S15,Cheng 2026 alone,10.8,prosthesis_group_results.csv,repeat_cheng_alone,exact_lower
+Supplementary Table S15,Cheng 2026 alone,32.3,prosthesis_group_results.csv,repeat_cheng_alone,exact_upper
+Supplementary Table S15,"Tamponade or effusion, main (Bai 2014 and Liu 2025 used; Cheng 2026 not included)",2,prosthesis_group_results.csv,tamponade_main,events
+Supplementary Table S15,"Tamponade or effusion, main (Bai 2014 and Liu 2025 used; Cheng 2026 not included)",345,prosthesis_group_results.csv,tamponade_main,patients
+Supplementary Table S15,"Tamponade or effusion, main (Bai 2014 and Liu 2025 used; Cheng 2026 not included)",6,prosthesis_group_results.csv,tamponade_main,k
+Supplementary Table S15,"Tamponade or effusion, main (Bai 2014 and Liu 2025 used; Cheng 2026 not included)",0.46,prosthesis_group_results.csv,tamponade_main,estimate
+Supplementary Table S15,"Tamponade or effusion, main (Bai 2014 and Liu 2025 used; Cheng 2026 not included)",0.03,prosthesis_group_results.csv,tamponade_main,ci_lower
+Supplementary Table S15,"Tamponade or effusion, main (Bai 2014 and Liu 2025 used; Cheng 2026 not included)",6.08,prosthesis_group_results.csv,tamponade_main,ci_upper
+Supplementary Table S15,"Tamponade or effusion, main (Bai 2014 and Liu 2025 used; Cheng 2026 not included)",0.36,prosthesis_group_results.csv,tamponade_main,tau2
+Supplementary Table S15,"Tamponade or effusion, main (Bai 2014 and Liu 2025 used; Cheng 2026 not included)",19.1,prosthesis_group_results.csv,tamponade_main,i2
+Supplementary Table S15,"Tamponade or effusion, main (Bai 2014 and Liu 2025 used; Cheng 2026 not included)",<0.01,prosthesis_group_results.csv,tamponade_main,prediction_lower
+Supplementary Table S15,"Tamponade or effusion, main (Bai 2014 and Liu 2025 used; Cheng 2026 not included)",21.7,prosthesis_group_results.csv,tamponade_main,prediction_upper
+Supplementary Table S15,"Tamponade or effusion, main (Bai 2014 and Liu 2025 used; Cheng 2026 not included)",0.58,prosthesis_group_results.csv,tamponade_main,crude_percent
+Supplementary Table S15,"Tamponade or effusion, main (Bai 2014 and Liu 2025 used; Cheng 2026 not included)",0.07,prosthesis_group_results.csv,tamponade_main,exact_lower
+Supplementary Table S15,"Tamponade or effusion, main (Bai 2014 and Liu 2025 used; Cheng 2026 not included)",2.08,prosthesis_group_results.csv,tamponade_main,exact_upper
+Supplementary Table S15,"Tamponade or effusion, main (Bai 2014 and Liu 2025 used; Cheng 2026 not included)",0.01,prosthesis_group_results.csv,tamponade_main,t_lower
+Supplementary Table S15,"Tamponade or effusion, main (Bai 2014 and Liu 2025 used; Cheng 2026 not included)",12.85,prosthesis_group_results.csv,tamponade_main,t_upper
+Supplementary Table S15,"Tamponade or effusion, main (Bai 2014 and Liu 2025 used; Cheng 2026 not included)",1.77,prosthesis_group_results.csv,tamponade_main,profile_upper
+Supplementary Table S15,Both Bai 2014 and Lakkireddy 2011,3,prosthesis_group_results.csv,tamponade_both_reports,events
+Supplementary Table S15,Both Bai 2014 and Lakkireddy 2011,395,prosthesis_group_results.csv,tamponade_both_reports,patients
+Supplementary Table S15,Both Bai 2014 and Lakkireddy 2011,7,prosthesis_group_results.csv,tamponade_both_reports,k
+Supplementary Table S15,Both Bai 2014 and Lakkireddy 2011,0.76,prosthesis_group_results.csv,tamponade_both_reports,estimate
+Supplementary Table S15,Both Bai 2014 and Lakkireddy 2011,0.25,prosthesis_group_results.csv,tamponade_both_reports,ci_lower
+Supplementary Table S15,Both Bai 2014 and Lakkireddy 2011,2.33,prosthesis_group_results.csv,tamponade_both_reports,ci_upper
+Supplementary Table S15,Both Bai 2014 and Lakkireddy 2011,0.17,prosthesis_group_results.csv,tamponade_both_reports,prediction_lower
+Supplementary Table S15,Both Bai 2014 and Lakkireddy 2011,3.28,prosthesis_group_results.csv,tamponade_both_reports,prediction_upper
+Supplementary Table S15,Both Bai 2014 and Lakkireddy 2011; without Almorad,0.82,prosthesis_group_results.csv,tamponade_both_no_almorad,estimate
+Supplementary Table S15,Both Bai 2014 and Lakkireddy 2011; without Almorad,0.26,prosthesis_group_results.csv,tamponade_both_no_almorad,ci_lower
+Supplementary Table S15,Both Bai 2014 and Lakkireddy 2011; without Almorad,2.50,prosthesis_group_results.csv,tamponade_both_no_almorad,ci_upper
+Supplementary Table S15,Both Bai 2014 and Lakkireddy 2011; without Almorad,3,prosthesis_group_results.csv,tamponade_both_no_almorad,events
+Supplementary Table S15,Both Bai 2014 and Lakkireddy 2011; without Almorad,368,prosthesis_group_results.csv,tamponade_both_no_almorad,patients
+Supplementary Table S15,Only one of Bai 2014's two events counted,1,prosthesis_group_results.csv,tamponade_bai_one_event,events
+Supplementary Table S15,Only one of Bai 2014's two events counted,345,prosthesis_group_results.csv,tamponade_bai_one_event,patients
+Supplementary Table S15,Only one of Bai 2014's two events counted,6,prosthesis_group_results.csv,tamponade_bai_one_event,k
+Supplementary Table S15,Only one of Bai 2014's two events counted,0.29,prosthesis_group_results.csv,tamponade_bai_one_event,estimate
+Supplementary Table S15,Only one of Bai 2014's two events counted,0.04,prosthesis_group_results.csv,tamponade_bai_one_event,ci_lower
+Supplementary Table S15,Only one of Bai 2014's two events counted,2.03,prosthesis_group_results.csv,tamponade_bai_one_event,ci_upper
+Supplementary Table S15,Only one of Bai 2014's two events counted,0.02,prosthesis_group_results.csv,tamponade_bai_one_event,prediction_lower
+Supplementary Table S15,Only one of Bai 2014's two events counted,4.48,prosthesis_group_results.csv,tamponade_bai_one_event,prediction_upper
+Supplementary Table S15,Only one of Bai 2014's two events counted,0.01,prosthesis_group_results.csv,tamponade_bai_one_event,exact_lower
+Supplementary Table S15,Only one of Bai 2014's two events counted,1.60,prosthesis_group_results.csv,tamponade_bai_one_event,exact_upper
+Supplementary Table S15,"Restricted to lower-concern results (Hussein, Scacciavillani)",0,prosthesis_group_results.csv,tamponade_lower_concern,events
+Supplementary Table S15,"Restricted to lower-concern results (Hussein, Scacciavillani)",97,prosthesis_group_results.csv,tamponade_lower_concern,patients
+Supplementary Table S15,"Restricted to lower-concern results (Hussein, Scacciavillani)",2,prosthesis_group_results.csv,tamponade_lower_concern,k
+Supplementary Table S15,"Restricted to lower-concern results (Hussein, Scacciavillani)",3.7,prosthesis_group_results.csv,tamponade_lower_concern,exact_upper
+Supplementary Table S15,"Restricted to lower-concern results (Hussein, Scacciavillani)",3.1,prosthesis_group_results.csv,tamponade_lower_concern,rule_of_three
+Supplementary Table S15,Cheng 2026 instead of Liu 2025,2,prosthesis_group_results.csv,tamponade_cheng_for_liu,events
+Supplementary Table S15,Cheng 2026 instead of Liu 2025,320,prosthesis_group_results.csv,tamponade_cheng_for_liu,patients
+Supplementary Table S15,Cheng 2026 instead of Liu 2025,6,prosthesis_group_results.csv,tamponade_cheng_for_liu,k
+Supplementary Table S15,Cheng 2026 instead of Liu 2025,0.55,prosthesis_group_results.csv,tamponade_cheng_for_liu,estimate
+Supplementary Table S15,Cheng 2026 instead of Liu 2025,0.05,prosthesis_group_results.csv,tamponade_cheng_for_liu,ci_lower
+Supplementary Table S15,Cheng 2026 instead of Liu 2025,6.00,prosthesis_group_results.csv,tamponade_cheng_for_liu,ci_upper
+Supplementary Table S15,Cheng 2026 instead of Liu 2025,0.17,prosthesis_group_results.csv,tamponade_cheng_for_liu,tau2
+Supplementary Table S15,Cheng 2026 instead of Liu 2025,0.01,prosthesis_group_results.csv,tamponade_cheng_for_liu,prediction_lower
+Supplementary Table S15,Cheng 2026 instead of Liu 2025,17.52,prosthesis_group_results.csv,tamponade_cheng_for_liu,prediction_upper
+Supplementary Table S15,Cheng 2026 added to Liu 2025 (shared patients may count twice),2,prosthesis_group_results.csv,tamponade_cheng_added,events
+Supplementary Table S15,Cheng 2026 added to Liu 2025 (shared patients may count twice),405,prosthesis_group_results.csv,tamponade_cheng_added,patients
+Supplementary Table S15,Cheng 2026 added to Liu 2025 (shared patients may count twice),7,prosthesis_group_results.csv,tamponade_cheng_added,k
+Supplementary Table S15,Cheng 2026 added to Liu 2025 (shared patients may count twice),0.33,prosthesis_group_results.csv,tamponade_cheng_added,estimate
+Supplementary Table S15,Cheng 2026 added to Liu 2025 (shared patients may count twice),0.01,prosthesis_group_results.csv,tamponade_cheng_added,ci_lower
+Supplementary Table S15,Cheng 2026 added to Liu 2025 (shared patients may count twice),6.73,prosthesis_group_results.csv,tamponade_cheng_added,ci_upper
+Supplementary Table S15,Cheng 2026 added to Liu 2025 (shared patients may count twice),0.67,prosthesis_group_results.csv,tamponade_cheng_added,tau2
+Supplementary Table S15,Cheng 2026 added to Liu 2025 (shared patients may count twice),<0.01,prosthesis_group_results.csv,tamponade_cheng_added,prediction_lower
+Supplementary Table S15,Cheng 2026 added to Liu 2025 (shared patients may count twice),24.03,prosthesis_group_results.csv,tamponade_cheng_added,prediction_upper
+Supplementary Table S15,"Stroke/TIA, main (Hussein, Lang, Liu, Bai, Scacciavillani, Almorad)",2,prosthesis_group_results.csv,stroke_main,events
+Supplementary Table S15,"Stroke/TIA, main (Hussein, Lang, Liu, Bai, Scacciavillani, Almorad)",345,prosthesis_group_results.csv,stroke_main,patients
+Supplementary Table S15,"Stroke/TIA, main (Hussein, Lang, Liu, Bai, Scacciavillani, Almorad)",6,prosthesis_group_results.csv,stroke_main,k
+Supplementary Table S15,"Stroke/TIA, main (Hussein, Lang, Liu, Bai, Scacciavillani, Almorad)",0.58,prosthesis_group_results.csv,stroke_main,estimate
+Supplementary Table S15,"Stroke/TIA, main (Hussein, Lang, Liu, Bai, Scacciavillani, Almorad)",0.15,prosthesis_group_results.csv,stroke_main,ci_lower
+Supplementary Table S15,"Stroke/TIA, main (Hussein, Lang, Liu, Bai, Scacciavillani, Almorad)",2.29,prosthesis_group_results.csv,stroke_main,ci_upper
+Supplementary Table S15,"Stroke/TIA, main (Hussein, Lang, Liu, Bai, Scacciavillani, Almorad)",0.0,prosthesis_group_results.csv,stroke_main,i2
+Supplementary Table S15,"Stroke/TIA, main (Hussein, Lang, Liu, Bai, Scacciavillani, Almorad)",0.1,prosthesis_group_results.csv,stroke_main,prediction_lower
+Supplementary Table S15,"Stroke/TIA, main (Hussein, Lang, Liu, Bai, Scacciavillani, Almorad)",4.0,prosthesis_group_results.csv,stroke_main,prediction_upper
+Supplementary Table S15,"Without the inferred zeros of Bai 2014 and Almorad 2022 (Hussein, Lang, Liu, Scacciavillani)",2,prosthesis_group_results.csv,stroke_no_inferred_zeros,events
+Supplementary Table S15,"Without the inferred zeros of Bai 2014 and Almorad 2022 (Hussein, Lang, Liu, Scacciavillani)",209,prosthesis_group_results.csv,stroke_no_inferred_zeros,patients
+Supplementary Table S15,"Without the inferred zeros of Bai 2014 and Almorad 2022 (Hussein, Lang, Liu, Scacciavillani)",4,prosthesis_group_results.csv,stroke_no_inferred_zeros,k
+Supplementary Table S15,"Without the inferred zeros of Bai 2014 and Almorad 2022 (Hussein, Lang, Liu, Scacciavillani)",1.0,prosthesis_group_results.csv,stroke_no_inferred_zeros,estimate
+Supplementary Table S15,"Without the inferred zeros of Bai 2014 and Almorad 2022 (Hussein, Lang, Liu, Scacciavillani)",0.2,prosthesis_group_results.csv,stroke_no_inferred_zeros,ci_lower
+Supplementary Table S15,"Without the inferred zeros of Bai 2014 and Almorad 2022 (Hussein, Lang, Liu, Scacciavillani)",3.7,prosthesis_group_results.csv,stroke_no_inferred_zeros,ci_upper
+Supplementary Table S15,Cheng 2026 instead of Liu 2025,1,prosthesis_group_results.csv,stroke_cheng_for_liu,events
+Supplementary Table S15,Cheng 2026 instead of Liu 2025,320,prosthesis_group_results.csv,stroke_cheng_for_liu,patients
+Supplementary Table S15,Cheng 2026 instead of Liu 2025,6,prosthesis_group_results.csv,stroke_cheng_for_liu,k
+Supplementary Table S15,Cheng 2026 instead of Liu 2025,0.3,prosthesis_group_results.csv,stroke_cheng_for_liu,crude_percent
+Supplementary Table S15,Cheng 2026 instead of Liu 2025,0.0,prosthesis_group_results.csv,stroke_cheng_for_liu,exact_lower
+Supplementary Table S15,Cheng 2026 instead of Liu 2025,1.7,prosthesis_group_results.csv,stroke_cheng_for_liu,exact_upper
+Supplementary Table S15,Cheng 2026 instead of Liu 2025,0.2,prosthesis_group_results.csv,stroke_cheng_for_liu,estimate
+Supplementary Table S15,Cheng 2026 instead of Liu 2025,0.0,prosthesis_group_results.csv,stroke_cheng_for_liu,ci_lower
+Supplementary Table S15,Cheng 2026 instead of Liu 2025,11.8,prosthesis_group_results.csv,stroke_cheng_for_liu,ci_upper
+Supplementary Table S15,Cheng 2026 instead of Liu 2025,1.20,prosthesis_group_results.csv,stroke_cheng_for_liu,tau2
+Supplementary Table S15,Cheng 2026 added to Liu 2025 (shared patients may count twice),2,prosthesis_group_results.csv,stroke_cheng_added,events
+Supplementary Table S15,Cheng 2026 added to Liu 2025 (shared patients may count twice),405,prosthesis_group_results.csv,stroke_cheng_added,patients
+Supplementary Table S15,Cheng 2026 added to Liu 2025 (shared patients may count twice),7,prosthesis_group_results.csv,stroke_cheng_added,k
+Supplementary Table S15,Cheng 2026 added to Liu 2025 (shared patients may count twice),0.5,prosthesis_group_results.csv,stroke_cheng_added,estimate
+Supplementary Table S15,Cheng 2026 added to Liu 2025 (shared patients may count twice),0.1,prosthesis_group_results.csv,stroke_cheng_added,ci_lower
+Supplementary Table S15,Cheng 2026 added to Liu 2025 (shared patients may count twice),2.0,prosthesis_group_results.csv,stroke_cheng_added,ci_upper
+Supplementary Table S15,Cheng 2026 added to Liu 2025 (shared patients may count twice),0.1,prosthesis_group_results.csv,stroke_cheng_added,prediction_lower
+Supplementary Table S15,Cheng 2026 added to Liu 2025 (shared patients may count twice),3.0,prosthesis_group_results.csv,stroke_cheng_added,prediction_upper
+Supplementary Table S15,"Catheter entrapment, main (Bai 2014 and Liu 2025 used; Cheng 2026 not included)",0,prosthesis_group_results.csv,entrapment_main,events
+Supplementary Table S15,"Catheter entrapment, main (Bai 2014 and Liu 2025 used; Cheng 2026 not included)",318,prosthesis_group_results.csv,entrapment_main,patients
+Supplementary Table S15,"Catheter entrapment, main (Bai 2014 and Liu 2025 used; Cheng 2026 not included)",5,prosthesis_group_results.csv,entrapment_main,k
+Supplementary Table S15,"Catheter entrapment, main (Bai 2014 and Liu 2025 used; Cheng 2026 not included)",0.94,prosthesis_group_results.csv,entrapment_main,rule_of_three
+Supplementary Table S15,"Catheter entrapment, main (Bai 2014 and Liu 2025 used; Cheng 2026 not included)",0.94,prosthesis_group_results.csv,entrapment_main,exact_one_sided_upper
+Supplementary Table S15,"Catheter entrapment, main (Bai 2014 and Liu 2025 used; Cheng 2026 not included)",1.15,prosthesis_group_results.csv,entrapment_main,exact_upper
+Supplementary Table S15,"Catheter entrapment, main (Bai 2014 and Liu 2025 used; Cheng 2026 not included); both reports",0.83,prosthesis_group_results.csv,entrapment_both_reports,rule_of_three
+Supplementary Table S15,"Catheter entrapment, main (Bai 2014 and Liu 2025 used; Cheng 2026 not included); both reports",0.82,prosthesis_group_results.csv,entrapment_both_reports,exact_one_sided_upper
+Supplementary Table S15,"Catheter entrapment, main (Bai 2014 and Liu 2025 used; Cheng 2026 not included); both reports",1.01,prosthesis_group_results.csv,entrapment_both_reports,exact_upper
+Supplementary Table S15,"Catheter entrapment, main (Bai 2014 and Liu 2025 used; Cheng 2026 not included); both reports",363,prosthesis_group_results.csv,entrapment_both_reports,patients
+Supplementary Table S15,Cheng 2026 instead of Liu 2025,0,prosthesis_group_results.csv,entrapment_cheng_for_liu,events
+Supplementary Table S15,Cheng 2026 instead of Liu 2025,293,prosthesis_group_results.csv,entrapment_cheng_for_liu,patients
+Supplementary Table S15,Cheng 2026 instead of Liu 2025,5,prosthesis_group_results.csv,entrapment_cheng_for_liu,k
+Supplementary Table S15,Cheng 2026 instead of Liu 2025,1.02,prosthesis_group_results.csv,entrapment_cheng_for_liu,rule_of_three
+Supplementary Table S15,Cheng 2026 instead of Liu 2025,1.02,prosthesis_group_results.csv,entrapment_cheng_for_liu,exact_one_sided_upper
+Supplementary Table S15,Cheng 2026 instead of Liu 2025,1.25,prosthesis_group_results.csv,entrapment_cheng_for_liu,exact_upper
+Supplementary Table S15,Cheng 2026 added to Liu 2025 (shared patients may count twice),0,prosthesis_group_results.csv,entrapment_cheng_added,events
+Supplementary Table S15,Cheng 2026 added to Liu 2025 (shared patients may count twice),378,prosthesis_group_results.csv,entrapment_cheng_added,patients
+Supplementary Table S15,Cheng 2026 added to Liu 2025 (shared patients may count twice),6,prosthesis_group_results.csv,entrapment_cheng_added,k
+Supplementary Table S15,Cheng 2026 added to Liu 2025 (shared patients may count twice),0.79,prosthesis_group_results.csv,entrapment_cheng_added,rule_of_three
+Supplementary Table S15,Cheng 2026 added to Liu 2025 (shared patients may count twice),0.79,prosthesis_group_results.csv,entrapment_cheng_added,exact_one_sided_upper
+Supplementary Table S15,Cheng 2026 added to Liu 2025 (shared patients may count twice),0.97,prosthesis_group_results.csv,entrapment_cheng_added,exact_upper
+Supplementary Table S15,"Repeat ablation, prosthesis groups versus controls, main",1.62,repeat_ablation_vs_controls.csv,"all four studies | inverse variance, REML, Wald",estimate
+Supplementary Table S15,"Repeat ablation, prosthesis groups versus controls, main",1.18,repeat_ablation_vs_controls.csv,"all four studies | inverse variance, REML, Wald",ci_lower
+Supplementary Table S15,"Repeat ablation, prosthesis groups versus controls, main",2.21,repeat_ablation_vs_controls.csv,"all four studies | inverse variance, REML, Wald",ci_upper
+Supplementary Table S15,"Repeat ablation, prosthesis groups versus controls, main; weight",55.1,study_risk_ratios.csv,Hussein 2011,weight_percent
+Supplementary Table S15,"Repeat ablation, prosthesis groups versus controls, main; weight",21.5,study_risk_ratios.csv,Lakkireddy 2011,weight_percent
+Supplementary Table S15,"Repeat ablation, prosthesis groups versus controls, main; weight",7.1,study_risk_ratios.csv,Lang 2005,weight_percent
+Supplementary Table S15,"Repeat ablation, prosthesis groups versus controls, main; weight",16.3,study_risk_ratios.csv,Deng 2015,weight_percent
+Supplementary Table S15,"Mantel-Haenszel, common effect (the registered Mantel-Haenszel random-effects model was replaced by inverse-variance REML)",1.61,repeat_ablation_vs_controls.csv,"all four studies | Mantel-Haenszel, common effect",estimate
+Supplementary Table S15,"Mantel-Haenszel, common effect (the registered Mantel-Haenszel random-effects model was replaced by inverse-variance REML)",1.18,repeat_ablation_vs_controls.csv,"all four studies | Mantel-Haenszel, common effect",ci_lower
+Supplementary Table S15,"Mantel-Haenszel, common effect (the registered Mantel-Haenszel random-effects model was replaced by inverse-variance REML)",2.21,repeat_ablation_vs_controls.csv,"all four studies | Mantel-Haenszel, common effect",ci_upper
+Supplementary Table S15,"Hartung-Knapp-Sidik-Jonkman, unmodified (added)",1.62,repeat_ablation_vs_controls.csv,"all four studies | Hartung-Knapp-Sidik-Jonkman, unmodified",estimate
+Supplementary Table S15,"Hartung-Knapp-Sidik-Jonkman, unmodified (added)",1.27,repeat_ablation_vs_controls.csv,"all four studies | Hartung-Knapp-Sidik-Jonkman, unmodified",ci_lower
+Supplementary Table S15,"Hartung-Knapp-Sidik-Jonkman, unmodified (added)",2.07,repeat_ablation_vs_controls.csv,"all four studies | Hartung-Knapp-Sidik-Jonkman, unmodified",ci_upper
+Supplementary Table S15,"Hartung-Knapp-Sidik-Jonkman, unmodified (added)",0.23,repeat_ablation_vs_controls.csv,"all four studies | Hartung-Knapp-Sidik-Jonkman, unmodified",variance_factor_q
+Supplementary Table S15,"Hartung-Knapp-Sidik-Jonkman, unmodified (added)",0.008,repeat_ablation_vs_controls.csv,"all four studies | Hartung-Knapp-Sidik-Jonkman, unmodified",p_value
+Supplementary Table S15,"Hartung-Knapp-Sidik-Jonkman, modified (q truncated at 1; added)",1.62,repeat_ablation_vs_controls.csv,"all four studies | Hartung-Knapp-Sidik-Jonkman, modified (q not below 1)",estimate
+Supplementary Table S15,"Hartung-Knapp-Sidik-Jonkman, modified (q truncated at 1; added)",0.97,repeat_ablation_vs_controls.csv,"all four studies | Hartung-Knapp-Sidik-Jonkman, modified (q not below 1)",ci_lower
+Supplementary Table S15,"Hartung-Knapp-Sidik-Jonkman, modified (q truncated at 1; added)",2.69,repeat_ablation_vs_controls.csv,"all four studies | Hartung-Knapp-Sidik-Jonkman, modified (q not below 1)",ci_upper
+Supplementary Table S15,"Hartung-Knapp-Sidik-Jonkman, modified (q truncated at 1; added)",0.057,repeat_ablation_vs_controls.csv,"all four studies | Hartung-Knapp-Sidik-Jonkman, modified (q not below 1)",p_value
+Supplementary Table S15,Leave out Hussein 2011,1.46,repeat_ablation_vs_controls.csv,"without Hussein 2011 | inverse variance, REML, Wald",estimate
+Supplementary Table S15,Leave out Hussein 2011,0.92,repeat_ablation_vs_controls.csv,"without Hussein 2011 | inverse variance, REML, Wald",ci_lower
+Supplementary Table S15,Leave out Hussein 2011,2.33,repeat_ablation_vs_controls.csv,"without Hussein 2011 | inverse variance, REML, Wald",ci_upper
+Supplementary Table S15,Leave out Hussein 2011; unmodified interval,0.94,repeat_ablation_vs_controls.csv,"without Hussein 2011 | Hartung-Knapp-Sidik-Jonkman, unmodified",ci_lower
+Supplementary Table S15,Leave out Hussein 2011; unmodified interval,2.28,repeat_ablation_vs_controls.csv,"without Hussein 2011 | Hartung-Knapp-Sidik-Jonkman, unmodified",ci_upper
+Supplementary Table S15,Leave out Hussein 2011; modified interval,0.52,repeat_ablation_vs_controls.csv,"without Hussein 2011 | Hartung-Knapp-Sidik-Jonkman, modified (q not below 1)",ci_lower
+Supplementary Table S15,Leave out Hussein 2011; modified interval,4.08,repeat_ablation_vs_controls.csv,"without Hussein 2011 | Hartung-Knapp-Sidik-Jonkman, modified (q not below 1)",ci_upper
+Supplementary Table S15,Leave out Hussein 2011; modified interval,0.252,repeat_ablation_vs_controls.csv,"without Hussein 2011 | Hartung-Knapp-Sidik-Jonkman, modified (q not below 1)",p_value
+Supplementary Table S15,Leave out Lakkireddy 2011,1.60,repeat_ablation_vs_controls.csv,"without Lakkireddy 2011 | inverse variance, REML, Wald",estimate
+Supplementary Table S15,Leave out Lakkireddy 2011,1.12,repeat_ablation_vs_controls.csv,"without Lakkireddy 2011 | inverse variance, REML, Wald",ci_lower
+Supplementary Table S15,Leave out Lakkireddy 2011,2.27,repeat_ablation_vs_controls.csv,"without Lakkireddy 2011 | inverse variance, REML, Wald",ci_upper
+Supplementary Table S15,Leave out Lakkireddy 2011; unmodified interval,1.02,repeat_ablation_vs_controls.csv,"without Lakkireddy 2011 | Hartung-Knapp-Sidik-Jonkman, unmodified",ci_lower
+Supplementary Table S15,Leave out Lakkireddy 2011; unmodified interval,2.50,repeat_ablation_vs_controls.csv,"without Lakkireddy 2011 | Hartung-Knapp-Sidik-Jonkman, unmodified",ci_upper
+Supplementary Table S15,Leave out Lakkireddy 2011; modified interval,0.74,repeat_ablation_vs_controls.csv,"without Lakkireddy 2011 | Hartung-Knapp-Sidik-Jonkman, modified (q not below 1)",ci_lower
+Supplementary Table S15,Leave out Lakkireddy 2011; modified interval,3.47,repeat_ablation_vs_controls.csv,"without Lakkireddy 2011 | Hartung-Knapp-Sidik-Jonkman, modified (q not below 1)",ci_upper
+Supplementary Table S15,Leave out Lakkireddy 2011; modified interval,0.122,repeat_ablation_vs_controls.csv,"without Lakkireddy 2011 | Hartung-Knapp-Sidik-Jonkman, modified (q not below 1)",p_value
+Supplementary Table S15,Leave out Lang 2005,1.64,repeat_ablation_vs_controls.csv,"without Lang 2005 | inverse variance, REML, Wald",estimate
+Supplementary Table S15,Leave out Lang 2005,1.19,repeat_ablation_vs_controls.csv,"without Lang 2005 | inverse variance, REML, Wald",ci_lower
+Supplementary Table S15,Leave out Lang 2005,2.27,repeat_ablation_vs_controls.csv,"without Lang 2005 | inverse variance, REML, Wald",ci_upper
+Supplementary Table S15,Leave out Lang 2005; unmodified interval,1.12,repeat_ablation_vs_controls.csv,"without Lang 2005 | Hartung-Knapp-Sidik-Jonkman, unmodified",ci_lower
+Supplementary Table S15,Leave out Lang 2005; unmodified interval,2.42,repeat_ablation_vs_controls.csv,"without Lang 2005 | Hartung-Knapp-Sidik-Jonkman, unmodified",ci_upper
+Supplementary Table S15,Leave out Lang 2005; modified interval,0.81,repeat_ablation_vs_controls.csv,"without Lang 2005 | Hartung-Knapp-Sidik-Jonkman, modified (q not below 1)",ci_lower
+Supplementary Table S15,Leave out Lang 2005; modified interval,3.35,repeat_ablation_vs_controls.csv,"without Lang 2005 | Hartung-Knapp-Sidik-Jonkman, modified (q not below 1)",ci_upper
+Supplementary Table S15,Leave out Lang 2005; modified interval,0.096,repeat_ablation_vs_controls.csv,"without Lang 2005 | Hartung-Knapp-Sidik-Jonkman, modified (q not below 1)",p_value
+Supplementary Table S15,Leave out Deng 2015,1.70,repeat_ablation_vs_controls.csv,"without Deng 2015 | inverse variance, REML, Wald",estimate
+Supplementary Table S15,Leave out Deng 2015,1.21,repeat_ablation_vs_controls.csv,"without Deng 2015 | inverse variance, REML, Wald",ci_lower
+Supplementary Table S15,Leave out Deng 2015,2.40,repeat_ablation_vs_controls.csv,"without Deng 2015 | inverse variance, REML, Wald",ci_upper
+Supplementary Table S15,Leave out Deng 2015; unmodified interval,1.35,repeat_ablation_vs_controls.csv,"without Deng 2015 | Hartung-Knapp-Sidik-Jonkman, unmodified",ci_lower
+Supplementary Table S15,Leave out Deng 2015; unmodified interval,2.14,repeat_ablation_vs_controls.csv,"without Deng 2015 | Hartung-Knapp-Sidik-Jonkman, unmodified",ci_upper
+Supplementary Table S15,Leave out Deng 2015; modified interval,0.80,repeat_ablation_vs_controls.csv,"without Deng 2015 | Hartung-Knapp-Sidik-Jonkman, modified (q not below 1)",ci_lower
+Supplementary Table S15,Leave out Deng 2015; modified interval,3.61,repeat_ablation_vs_controls.csv,"without Deng 2015 | Hartung-Knapp-Sidik-Jonkman, modified (q not below 1)",ci_upper
+Supplementary Table S15,Leave out Deng 2015; modified interval,0.093,repeat_ablation_vs_controls.csv,"without Deng 2015 | Hartung-Knapp-Sidik-Jonkman, modified (q not below 1)",p_value
+Supplementary Table S15,"Risk difference, repeat ablation versus controls, random effects (REML, Wald; illustrative; added)",11.4,repeat_ablation_vs_controls.csv,"risk difference | inverse variance, REML, Wald",estimate
+Supplementary Table S15,"Risk difference, repeat ablation versus controls, random effects (REML, Wald; illustrative; added)",3.4,repeat_ablation_vs_controls.csv,"risk difference | inverse variance, REML, Wald",ci_lower
+Supplementary Table S15,"Risk difference, repeat ablation versus controls, random effects (REML, Wald; illustrative; added)",19.4,repeat_ablation_vs_controls.csv,"risk difference | inverse variance, REML, Wald",ci_upper
+Supplementary Table S15,Crude risk difference (illustrative only),12.8,repeat_ablation_vs_controls.csv,crude risk difference | all patients counted together,estimate
+Supplementary Table S15,Wald RR applied to the crude control risk (illustrative only),12.0,repeat_ablation_vs_controls.csv,risk ratio applied to the crude control risk | Wald interval of the risk ratio; control risk treated as fixed,estimate
+Supplementary Table S15,Wald RR applied to the crude control risk (illustrative only),3.6,repeat_ablation_vs_controls.csv,risk ratio applied to the crude control risk | Wald interval of the risk ratio; control risk treated as fixed,ci_lower
+Supplementary Table S15,Wald RR applied to the crude control risk (illustrative only),23.6,repeat_ablation_vs_controls.csv,risk ratio applied to the crude control risk | Wald interval of the risk ratio; control risk treated as fixed,ci_upper
+Supplementary Table S15 (continued),"Tamponade or effusion, main pool",6,prosthesis_group_results.csv,tamponade_main,k
+Supplementary Table S15 (continued),"Tamponade or effusion, main pool",2,prosthesis_group_results.csv,tamponade_main,events
+Supplementary Table S15 (continued),"Tamponade or effusion, main pool",345,prosthesis_group_results.csv,tamponade_main,patients
+Supplementary Table S15 (continued),"Tamponade or effusion, main pool",0.58,prosthesis_group_results.csv,tamponade_main,crude_percent
+Supplementary Table S15 (continued),"Tamponade or effusion, main pool",0.07,prosthesis_group_results.csv,tamponade_main,exact_lower
+Supplementary Table S15 (continued),"Tamponade or effusion, main pool",2.08,prosthesis_group_results.csv,tamponade_main,exact_upper
+Supplementary Table S15 (continued),"Tamponade or effusion, main pool",1.81,prosthesis_group_results.csv,tamponade_main,exact_one_sided_upper
+Supplementary Table S15 (continued),"Tamponade or effusion, main pool",0.46,prosthesis_group_results.csv,tamponade_main,estimate
+Supplementary Table S15 (continued),"Tamponade or effusion, main pool",0.03,prosthesis_group_results.csv,tamponade_main,ci_lower
+Supplementary Table S15 (continued),"Tamponade or effusion, main pool",6.08,prosthesis_group_results.csv,tamponade_main,ci_upper
+Supplementary Table S15 (continued),"Tamponade or effusion, main pool; Leave out Bai 2014",5,prosthesis_group_results.csv,tamponade_no_bai,k
+Supplementary Table S15 (continued),"Tamponade or effusion, main pool; Leave out Bai 2014",0,prosthesis_group_results.csv,tamponade_no_bai,events
+Supplementary Table S15 (continued),"Tamponade or effusion, main pool; Leave out Bai 2014",236,prosthesis_group_results.csv,tamponade_no_bai,patients
+Supplementary Table S15 (continued),"Tamponade or effusion, main pool; Leave out Bai 2014",0.00,prosthesis_group_results.csv,tamponade_no_bai,crude_percent
+Supplementary Table S15 (continued),"Tamponade or effusion, main pool; Leave out Bai 2014",0.00,prosthesis_group_results.csv,tamponade_no_bai,exact_lower
+Supplementary Table S15 (continued),"Tamponade or effusion, main pool; Leave out Bai 2014",1.55,prosthesis_group_results.csv,tamponade_no_bai,exact_upper
+Supplementary Table S15 (continued),"Tamponade or effusion, main pool; Leave out Bai 2014",1.26,prosthesis_group_results.csv,tamponade_no_bai,exact_one_sided_upper
+Supplementary Table S15 (continued),"Tamponade or effusion, main pool; Leave out Bai 2014",1.27,prosthesis_group_results.csv,tamponade_no_bai,rule_of_three
+Supplementary Table S15 (continued),"Tamponade or effusion, main pool; Both Bai 2014 and Lakkireddy 2011",7,prosthesis_group_results.csv,tamponade_both_reports,k
+Supplementary Table S15 (continued),"Tamponade or effusion, main pool; Both Bai 2014 and Lakkireddy 2011",3,prosthesis_group_results.csv,tamponade_both_reports,events
+Supplementary Table S15 (continued),"Tamponade or effusion, main pool; Both Bai 2014 and Lakkireddy 2011",395,prosthesis_group_results.csv,tamponade_both_reports,patients
+Supplementary Table S15 (continued),"Tamponade or effusion, main pool; Both Bai 2014 and Lakkireddy 2011",0.76,prosthesis_group_results.csv,tamponade_both_reports,crude_percent
+Supplementary Table S15 (continued),"Tamponade or effusion, main pool; Both Bai 2014 and Lakkireddy 2011",0.16,prosthesis_group_results.csv,tamponade_both_reports,exact_lower
+Supplementary Table S15 (continued),"Tamponade or effusion, main pool; Both Bai 2014 and Lakkireddy 2011",2.20,prosthesis_group_results.csv,tamponade_both_reports,exact_upper
+Supplementary Table S15 (continued),"Tamponade or effusion, main pool; Both Bai 2014 and Lakkireddy 2011",1.95,prosthesis_group_results.csv,tamponade_both_reports,exact_one_sided_upper
+Supplementary Table S15 (continued),"Tamponade or effusion, main pool; Both Bai 2014 and Lakkireddy 2011",0.76,prosthesis_group_results.csv,tamponade_both_reports,estimate
+Supplementary Table S15 (continued),"Tamponade or effusion, main pool; Both Bai 2014 and Lakkireddy 2011",0.25,prosthesis_group_results.csv,tamponade_both_reports,ci_lower
+Supplementary Table S15 (continued),"Tamponade or effusion, main pool; Both Bai 2014 and Lakkireddy 2011",2.33,prosthesis_group_results.csv,tamponade_both_reports,ci_upper
+Supplementary Table S15 (continued),"Tamponade or effusion, without mixed-group studies",4,prosthesis_group_results.csv,tamponade_standard,k
+Supplementary Table S15 (continued),"Tamponade or effusion, without mixed-group studies",2,prosthesis_group_results.csv,tamponade_standard,events
+Supplementary Table S15 (continued),"Tamponade or effusion, without mixed-group studies",302,prosthesis_group_results.csv,tamponade_standard,patients
+Supplementary Table S15 (continued),"Tamponade or effusion, without mixed-group studies",0.66,prosthesis_group_results.csv,tamponade_standard,crude_percent
+Supplementary Table S15 (continued),"Tamponade or effusion, without mixed-group studies",0.08,prosthesis_group_results.csv,tamponade_standard,exact_lower
+Supplementary Table S15 (continued),"Tamponade or effusion, without mixed-group studies",2.37,prosthesis_group_results.csv,tamponade_standard,exact_upper
+Supplementary Table S15 (continued),"Tamponade or effusion, without mixed-group studies",2.07,prosthesis_group_results.csv,tamponade_standard,exact_one_sided_upper
+Supplementary Table S15 (continued),"Tamponade or effusion, without mixed-group studies",0.58,prosthesis_group_results.csv,tamponade_standard,estimate
+Supplementary Table S15 (continued),"Tamponade or effusion, without mixed-group studies",0.05,prosthesis_group_results.csv,tamponade_standard,ci_lower
+Supplementary Table S15 (continued),"Tamponade or effusion, without mixed-group studies",5.78,prosthesis_group_results.csv,tamponade_standard,ci_upper
+Supplementary Table S15 (continued),"Tamponade or effusion, without mixed-group studies; Leave out Bai 2014",3,prosthesis_group_results.csv,tamponade_standard_no_bai,k
+Supplementary Table S15 (continued),"Tamponade or effusion, without mixed-group studies; Leave out Bai 2014",0,prosthesis_group_results.csv,tamponade_standard_no_bai,events
+Supplementary Table S15 (continued),"Tamponade or effusion, without mixed-group studies; Leave out Bai 2014",193,prosthesis_group_results.csv,tamponade_standard_no_bai,patients
+Supplementary Table S15 (continued),"Tamponade or effusion, without mixed-group studies; Leave out Bai 2014",0.00,prosthesis_group_results.csv,tamponade_standard_no_bai,crude_percent
+Supplementary Table S15 (continued),"Tamponade or effusion, without mixed-group studies; Leave out Bai 2014",0.00,prosthesis_group_results.csv,tamponade_standard_no_bai,exact_lower
+Supplementary Table S15 (continued),"Tamponade or effusion, without mixed-group studies; Leave out Bai 2014",1.89,prosthesis_group_results.csv,tamponade_standard_no_bai,exact_upper
+Supplementary Table S15 (continued),"Tamponade or effusion, without mixed-group studies; Leave out Bai 2014",1.54,prosthesis_group_results.csv,tamponade_standard_no_bai,exact_one_sided_upper
+Supplementary Table S15 (continued),"Tamponade or effusion, without mixed-group studies; Leave out Bai 2014",1.55,prosthesis_group_results.csv,tamponade_standard_no_bai,rule_of_three
+Supplementary Table S15 (continued),"Tamponade or effusion, without mixed-group studies; Both Bai 2014 and Lakkireddy 2011",5,prosthesis_group_results.csv,tamponade_standard_both_reports,k
+Supplementary Table S15 (continued),"Tamponade or effusion, without mixed-group studies; Both Bai 2014 and Lakkireddy 2011",3,prosthesis_group_results.csv,tamponade_standard_both_reports,events
+Supplementary Table S15 (continued),"Tamponade or effusion, without mixed-group studies; Both Bai 2014 and Lakkireddy 2011",352,prosthesis_group_results.csv,tamponade_standard_both_reports,patients
+Supplementary Table S15 (continued),"Tamponade or effusion, without mixed-group studies; Both Bai 2014 and Lakkireddy 2011",0.85,prosthesis_group_results.csv,tamponade_standard_both_reports,crude_percent
+Supplementary Table S15 (continued),"Tamponade or effusion, without mixed-group studies; Both Bai 2014 and Lakkireddy 2011",0.18,prosthesis_group_results.csv,tamponade_standard_both_reports,exact_lower
+Supplementary Table S15 (continued),"Tamponade or effusion, without mixed-group studies; Both Bai 2014 and Lakkireddy 2011",2.47,prosthesis_group_results.csv,tamponade_standard_both_reports,exact_upper
+Supplementary Table S15 (continued),"Tamponade or effusion, without mixed-group studies; Both Bai 2014 and Lakkireddy 2011",2.19,prosthesis_group_results.csv,tamponade_standard_both_reports,exact_one_sided_upper
+Supplementary Table S15 (continued),"Tamponade or effusion, without mixed-group studies; Both Bai 2014 and Lakkireddy 2011",0.85,prosthesis_group_results.csv,tamponade_standard_both_reports,estimate
+Supplementary Table S15 (continued),"Tamponade or effusion, without mixed-group studies; Both Bai 2014 and Lakkireddy 2011",0.28,prosthesis_group_results.csv,tamponade_standard_both_reports,ci_lower
+Supplementary Table S15 (continued),"Tamponade or effusion, without mixed-group studies; Both Bai 2014 and Lakkireddy 2011",2.61,prosthesis_group_results.csv,tamponade_standard_both_reports,ci_upper
+Supplementary Table S15 (continued),"Stroke/TIA, main pool",6,prosthesis_group_results.csv,stroke_main,k
+Supplementary Table S15 (continued),"Stroke/TIA, main pool",2,prosthesis_group_results.csv,stroke_main,events
+Supplementary Table S15 (continued),"Stroke/TIA, main pool",345,prosthesis_group_results.csv,stroke_main,patients
+Supplementary Table S15 (continued),"Stroke/TIA, main pool",0.58,prosthesis_group_results.csv,stroke_main,crude_percent
+Supplementary Table S15 (continued),"Stroke/TIA, main pool",0.07,prosthesis_group_results.csv,stroke_main,exact_lower
+Supplementary Table S15 (continued),"Stroke/TIA, main pool",2.08,prosthesis_group_results.csv,stroke_main,exact_upper
+Supplementary Table S15 (continued),"Stroke/TIA, main pool",1.81,prosthesis_group_results.csv,stroke_main,exact_one_sided_upper
+Supplementary Table S15 (continued),"Stroke/TIA, main pool",0.58,prosthesis_group_results.csv,stroke_main,estimate
+Supplementary Table S15 (continued),"Stroke/TIA, main pool",0.15,prosthesis_group_results.csv,stroke_main,ci_lower
+Supplementary Table S15 (continued),"Stroke/TIA, main pool",2.29,prosthesis_group_results.csv,stroke_main,ci_upper
+Supplementary Table S15 (continued),"Stroke/TIA, main pool; Leave out Bai 2014",5,prosthesis_group_results.csv,stroke_no_bai,k
+Supplementary Table S15 (continued),"Stroke/TIA, main pool; Leave out Bai 2014",2,prosthesis_group_results.csv,stroke_no_bai,events
+Supplementary Table S15 (continued),"Stroke/TIA, main pool; Leave out Bai 2014",236,prosthesis_group_results.csv,stroke_no_bai,patients
+Supplementary Table S15 (continued),"Stroke/TIA, main pool; Leave out Bai 2014",0.85,prosthesis_group_results.csv,stroke_no_bai,crude_percent
+Supplementary Table S15 (continued),"Stroke/TIA, main pool; Leave out Bai 2014",0.10,prosthesis_group_results.csv,stroke_no_bai,exact_lower
+Supplementary Table S15 (continued),"Stroke/TIA, main pool; Leave out Bai 2014",3.03,prosthesis_group_results.csv,stroke_no_bai,exact_upper
+Supplementary Table S15 (continued),"Stroke/TIA, main pool; Leave out Bai 2014",2.64,prosthesis_group_results.csv,stroke_no_bai,exact_one_sided_upper
+Supplementary Table S15 (continued),"Stroke/TIA, main pool; Leave out Bai 2014",0.85,prosthesis_group_results.csv,stroke_no_bai,estimate
+Supplementary Table S15 (continued),"Stroke/TIA, main pool; Leave out Bai 2014",0.21,prosthesis_group_results.csv,stroke_no_bai,ci_lower
+Supplementary Table S15 (continued),"Stroke/TIA, main pool; Leave out Bai 2014",3.32,prosthesis_group_results.csv,stroke_no_bai,ci_upper
+Supplementary Table S15 (continued),"Stroke/TIA, without mixed-group studies",4,prosthesis_group_results.csv,stroke_standard,k
+Supplementary Table S15 (continued),"Stroke/TIA, without mixed-group studies",2,prosthesis_group_results.csv,stroke_standard,events
+Supplementary Table S15 (continued),"Stroke/TIA, without mixed-group studies",302,prosthesis_group_results.csv,stroke_standard,patients
+Supplementary Table S15 (continued),"Stroke/TIA, without mixed-group studies",0.66,prosthesis_group_results.csv,stroke_standard,crude_percent
+Supplementary Table S15 (continued),"Stroke/TIA, without mixed-group studies",0.08,prosthesis_group_results.csv,stroke_standard,exact_lower
+Supplementary Table S15 (continued),"Stroke/TIA, without mixed-group studies",2.37,prosthesis_group_results.csv,stroke_standard,exact_upper
+Supplementary Table S15 (continued),"Stroke/TIA, without mixed-group studies",2.07,prosthesis_group_results.csv,stroke_standard,exact_one_sided_upper
+Supplementary Table S15 (continued),"Stroke/TIA, without mixed-group studies",0.66,prosthesis_group_results.csv,stroke_standard,estimate
+Supplementary Table S15 (continued),"Stroke/TIA, without mixed-group studies",0.17,prosthesis_group_results.csv,stroke_standard,ci_lower
+Supplementary Table S15 (continued),"Stroke/TIA, without mixed-group studies",2.61,prosthesis_group_results.csv,stroke_standard,ci_upper
+Supplementary Table S15 (continued),"Stroke/TIA, without mixed-group studies; Leave out Bai 2014",3,prosthesis_group_results.csv,stroke_standard_no_bai,k
+Supplementary Table S15 (continued),"Stroke/TIA, without mixed-group studies; Leave out Bai 2014",2,prosthesis_group_results.csv,stroke_standard_no_bai,events
+Supplementary Table S15 (continued),"Stroke/TIA, without mixed-group studies; Leave out Bai 2014",193,prosthesis_group_results.csv,stroke_standard_no_bai,patients
+Supplementary Table S15 (continued),"Stroke/TIA, without mixed-group studies; Leave out Bai 2014",1.04,prosthesis_group_results.csv,stroke_standard_no_bai,crude_percent
+Supplementary Table S15 (continued),"Stroke/TIA, without mixed-group studies; Leave out Bai 2014",0.13,prosthesis_group_results.csv,stroke_standard_no_bai,exact_lower
+Supplementary Table S15 (continued),"Stroke/TIA, without mixed-group studies; Leave out Bai 2014",3.69,prosthesis_group_results.csv,stroke_standard_no_bai,exact_upper
+Supplementary Table S15 (continued),"Stroke/TIA, without mixed-group studies; Leave out Bai 2014",3.23,prosthesis_group_results.csv,stroke_standard_no_bai,exact_one_sided_upper
+Supplementary Table S15 (continued),"Stroke/TIA, without mixed-group studies; Leave out Bai 2014",1.04,prosthesis_group_results.csv,stroke_standard_no_bai,estimate
+Supplementary Table S15 (continued),"Stroke/TIA, without mixed-group studies; Leave out Bai 2014",0.26,prosthesis_group_results.csv,stroke_standard_no_bai,ci_lower
+Supplementary Table S15 (continued),"Stroke/TIA, without mixed-group studies; Leave out Bai 2014",4.05,prosthesis_group_results.csv,stroke_standard_no_bai,ci_upper
+Supplementary Table S15 (continued),"Catheter entrapment, main pool",5,prosthesis_group_results.csv,entrapment_main,k
+Supplementary Table S15 (continued),"Catheter entrapment, main pool",0,prosthesis_group_results.csv,entrapment_main,events
+Supplementary Table S15 (continued),"Catheter entrapment, main pool",318,prosthesis_group_results.csv,entrapment_main,patients
+Supplementary Table S15 (continued),"Catheter entrapment, main pool",0.00,prosthesis_group_results.csv,entrapment_main,crude_percent
+Supplementary Table S15 (continued),"Catheter entrapment, main pool",0.00,prosthesis_group_results.csv,entrapment_main,exact_lower
+Supplementary Table S15 (continued),"Catheter entrapment, main pool",1.15,prosthesis_group_results.csv,entrapment_main,exact_upper
+Supplementary Table S15 (continued),"Catheter entrapment, main pool",0.94,prosthesis_group_results.csv,entrapment_main,exact_one_sided_upper
+Supplementary Table S15 (continued),"Catheter entrapment, main pool",0.94,prosthesis_group_results.csv,entrapment_main,rule_of_three
+Supplementary Table S15 (continued),"Catheter entrapment, main pool; Leave out Bai 2014",4,prosthesis_group_results.csv,entrapment_no_bai,k
+Supplementary Table S15 (continued),"Catheter entrapment, main pool; Leave out Bai 2014",0,prosthesis_group_results.csv,entrapment_no_bai,events
+Supplementary Table S15 (continued),"Catheter entrapment, main pool; Leave out Bai 2014",209,prosthesis_group_results.csv,entrapment_no_bai,patients
+Supplementary Table S15 (continued),"Catheter entrapment, main pool; Leave out Bai 2014",0.00,prosthesis_group_results.csv,entrapment_no_bai,crude_percent
+Supplementary Table S15 (continued),"Catheter entrapment, main pool; Leave out Bai 2014",0.00,prosthesis_group_results.csv,entrapment_no_bai,exact_lower
+Supplementary Table S15 (continued),"Catheter entrapment, main pool; Leave out Bai 2014",1.75,prosthesis_group_results.csv,entrapment_no_bai,exact_upper
+Supplementary Table S15 (continued),"Catheter entrapment, main pool; Leave out Bai 2014",1.42,prosthesis_group_results.csv,entrapment_no_bai,exact_one_sided_upper
+Supplementary Table S15 (continued),"Catheter entrapment, main pool; Leave out Bai 2014",1.44,prosthesis_group_results.csv,entrapment_no_bai,rule_of_three
+Supplementary Table S15 (continued),"Catheter entrapment, main pool; Both Bai 2014 and Lakkireddy 2011",6,prosthesis_group_results.csv,entrapment_both_reports,k
+Supplementary Table S15 (continued),"Catheter entrapment, main pool; Both Bai 2014 and Lakkireddy 2011",0,prosthesis_group_results.csv,entrapment_both_reports,events
+Supplementary Table S15 (continued),"Catheter entrapment, main pool; Both Bai 2014 and Lakkireddy 2011",363,prosthesis_group_results.csv,entrapment_both_reports,patients
+Supplementary Table S15 (continued),"Catheter entrapment, main pool; Both Bai 2014 and Lakkireddy 2011",0.00,prosthesis_group_results.csv,entrapment_both_reports,crude_percent
+Supplementary Table S15 (continued),"Catheter entrapment, main pool; Both Bai 2014 and Lakkireddy 2011",0.00,prosthesis_group_results.csv,entrapment_both_reports,exact_lower
+Supplementary Table S15 (continued),"Catheter entrapment, main pool; Both Bai 2014 and Lakkireddy 2011",1.01,prosthesis_group_results.csv,entrapment_both_reports,exact_upper
+Supplementary Table S15 (continued),"Catheter entrapment, main pool; Both Bai 2014 and Lakkireddy 2011",0.82,prosthesis_group_results.csv,entrapment_both_reports,exact_one_sided_upper
+Supplementary Table S15 (continued),"Catheter entrapment, main pool; Both Bai 2014 and Lakkireddy 2011",0.83,prosthesis_group_results.csv,entrapment_both_reports,rule_of_three
+Supplementary Table S15 (continued),"Catheter entrapment, without mixed-group studies",3,prosthesis_group_results.csv,entrapment_standard,k
+Supplementary Table S15 (continued),"Catheter entrapment, without mixed-group studies",0,prosthesis_group_results.csv,entrapment_standard,events
+Supplementary Table S15 (continued),"Catheter entrapment, without mixed-group studies",275,prosthesis_group_results.csv,entrapment_standard,patients
+Supplementary Table S15 (continued),"Catheter entrapment, without mixed-group studies",0.00,prosthesis_group_results.csv,entrapment_standard,crude_percent
+Supplementary Table S15 (continued),"Catheter entrapment, without mixed-group studies",0.00,prosthesis_group_results.csv,entrapment_standard,exact_lower
+Supplementary Table S15 (continued),"Catheter entrapment, without mixed-group studies",1.33,prosthesis_group_results.csv,entrapment_standard,exact_upper
+Supplementary Table S15 (continued),"Catheter entrapment, without mixed-group studies",1.08,prosthesis_group_results.csv,entrapment_standard,exact_one_sided_upper
+Supplementary Table S15 (continued),"Catheter entrapment, without mixed-group studies",1.09,prosthesis_group_results.csv,entrapment_standard,rule_of_three
+Supplementary Table S15 (continued),"Catheter entrapment, without mixed-group studies; Leave out Bai 2014",2,prosthesis_group_results.csv,entrapment_standard_no_bai,k
+Supplementary Table S15 (continued),"Catheter entrapment, without mixed-group studies; Leave out Bai 2014",0,prosthesis_group_results.csv,entrapment_standard_no_bai,events
+Supplementary Table S15 (continued),"Catheter entrapment, without mixed-group studies; Leave out Bai 2014",166,prosthesis_group_results.csv,entrapment_standard_no_bai,patients
+Supplementary Table S15 (continued),"Catheter entrapment, without mixed-group studies; Leave out Bai 2014",0.00,prosthesis_group_results.csv,entrapment_standard_no_bai,crude_percent
+Supplementary Table S15 (continued),"Catheter entrapment, without mixed-group studies; Leave out Bai 2014",0.00,prosthesis_group_results.csv,entrapment_standard_no_bai,exact_lower
+Supplementary Table S15 (continued),"Catheter entrapment, without mixed-group studies; Leave out Bai 2014",2.20,prosthesis_group_results.csv,entrapment_standard_no_bai,exact_upper
+Supplementary Table S15 (continued),"Catheter entrapment, without mixed-group studies; Leave out Bai 2014",1.79,prosthesis_group_results.csv,entrapment_standard_no_bai,exact_one_sided_upper
+Supplementary Table S15 (continued),"Catheter entrapment, without mixed-group studies; Leave out Bai 2014",1.81,prosthesis_group_results.csv,entrapment_standard_no_bai,rule_of_three
+Supplementary Table S15 (continued),"Catheter entrapment, without mixed-group studies; Both Bai 2014 and Lakkireddy 2011",4,prosthesis_group_results.csv,entrapment_standard_both_reports,k
+Supplementary Table S15 (continued),"Catheter entrapment, without mixed-group studies; Both Bai 2014 and Lakkireddy 2011",0,prosthesis_group_results.csv,entrapment_standard_both_reports,events
+Supplementary Table S15 (continued),"Catheter entrapment, without mixed-group studies; Both Bai 2014 and Lakkireddy 2011",320,prosthesis_group_results.csv,entrapment_standard_both_reports,patients
+Supplementary Table S15 (continued),"Catheter entrapment, without mixed-group studies; Both Bai 2014 and Lakkireddy 2011",0.00,prosthesis_group_results.csv,entrapment_standard_both_reports,crude_percent
+Supplementary Table S15 (continued),"Catheter entrapment, without mixed-group studies; Both Bai 2014 and Lakkireddy 2011",0.00,prosthesis_group_results.csv,entrapment_standard_both_reports,exact_lower
+Supplementary Table S15 (continued),"Catheter entrapment, without mixed-group studies; Both Bai 2014 and Lakkireddy 2011",1.15,prosthesis_group_results.csv,entrapment_standard_both_reports,exact_upper
+Supplementary Table S15 (continued),"Catheter entrapment, without mixed-group studies; Both Bai 2014 and Lakkireddy 2011",0.93,prosthesis_group_results.csv,entrapment_standard_both_reports,exact_one_sided_upper
+Supplementary Table S15 (continued),"Catheter entrapment, without mixed-group studies; Both Bai 2014 and Lakkireddy 2011",0.94,prosthesis_group_results.csv,entrapment_standard_both_reports,rule_of_three
+Supplementary Table S15 (continued),"Liu 2010 only, 1 event, N 352",6,entrapment_exploratory_sets.csv,X01,k
+Supplementary Table S15 (continued),"Liu 2010 only, 1 event, N 352",1,entrapment_exploratory_sets.csv,X01,events
+Supplementary Table S15 (continued),"Liu 2010 only, 1 event, N 352",352,entrapment_exploratory_sets.csv,X01,patients
+Supplementary Table S15 (continued),"Liu 2010 only, 1 event, N 352",0.28,entrapment_exploratory_sets.csv,X01,crude_percent
+Supplementary Table S15 (continued),"Liu 2010 only, 1 event, N 352",0.01,entrapment_exploratory_sets.csv,X01,exact_lower
+Supplementary Table S15 (continued),"Liu 2010 only, 1 event, N 352",1.57,entrapment_exploratory_sets.csv,X01,exact_upper
+Supplementary Table S15 (continued),"Liu 2010 only, 1 event, N 352",1.34,entrapment_exploratory_sets.csv,X01,exact_one_sided_upper
+Supplementary Table S15 (continued),"Liu 2010 only, 1 event, N 360",6,entrapment_exploratory_sets.csv,X02,k
+Supplementary Table S15 (continued),"Liu 2010 only, 1 event, N 360",1,entrapment_exploratory_sets.csv,X02,events
+Supplementary Table S15 (continued),"Liu 2010 only, 1 event, N 360",360,entrapment_exploratory_sets.csv,X02,patients
+Supplementary Table S15 (continued),"Liu 2010 only, 1 event, N 360",0.28,entrapment_exploratory_sets.csv,X02,crude_percent
+Supplementary Table S15 (continued),"Liu 2010 only, 1 event, N 360",0.01,entrapment_exploratory_sets.csv,X02,exact_lower
+Supplementary Table S15 (continued),"Liu 2010 only, 1 event, N 360",1.54,entrapment_exploratory_sets.csv,X02,exact_upper
+Supplementary Table S15 (continued),"Liu 2010 only, 1 event, N 360",1.31,entrapment_exploratory_sets.csv,X02,exact_one_sided_upper
+Supplementary Table S15 (continued),"Liu 2010 only, 1 event, N 362",6,entrapment_exploratory_sets.csv,X03,k
+Supplementary Table S15 (continued),"Liu 2010 only, 1 event, N 362",1,entrapment_exploratory_sets.csv,X03,events
+Supplementary Table S15 (continued),"Liu 2010 only, 1 event, N 362",362,entrapment_exploratory_sets.csv,X03,patients
+Supplementary Table S15 (continued),"Liu 2010 only, 1 event, N 362",0.28,entrapment_exploratory_sets.csv,X03,crude_percent
+Supplementary Table S15 (continued),"Liu 2010 only, 1 event, N 362",0.01,entrapment_exploratory_sets.csv,X03,exact_lower
+Supplementary Table S15 (continued),"Liu 2010 only, 1 event, N 362",1.53,entrapment_exploratory_sets.csv,X03,exact_upper
+Supplementary Table S15 (continued),"Liu 2010 only, 1 event, N 362",1.30,entrapment_exploratory_sets.csv,X03,exact_one_sided_upper
+Supplementary Table S15 (continued),"Liu 2010 only, 1 event, N 367",6,entrapment_exploratory_sets.csv,X04,k
+Supplementary Table S15 (continued),"Liu 2010 only, 1 event, N 367",1,entrapment_exploratory_sets.csv,X04,events
+Supplementary Table S15 (continued),"Liu 2010 only, 1 event, N 367",367,entrapment_exploratory_sets.csv,X04,patients
+Supplementary Table S15 (continued),"Liu 2010 only, 1 event, N 367",0.27,entrapment_exploratory_sets.csv,X04,crude_percent
+Supplementary Table S15 (continued),"Liu 2010 only, 1 event, N 367",0.01,entrapment_exploratory_sets.csv,X04,exact_lower
+Supplementary Table S15 (continued),"Liu 2010 only, 1 event, N 367",1.51,entrapment_exploratory_sets.csv,X04,exact_upper
+Supplementary Table S15 (continued),"Liu 2010 only, 1 event, N 367",1.29,entrapment_exploratory_sets.csv,X04,exact_one_sided_upper
+Supplementary Table S15 (continued),"Liu 2010 only, 1 event, N 368",6,entrapment_exploratory_sets.csv,X05,k
+Supplementary Table S15 (continued),"Liu 2010 only, 1 event, N 368",1,entrapment_exploratory_sets.csv,X05,events
+Supplementary Table S15 (continued),"Liu 2010 only, 1 event, N 368",368,entrapment_exploratory_sets.csv,X05,patients
+Supplementary Table S15 (continued),"Liu 2010 only, 1 event, N 368",0.27,entrapment_exploratory_sets.csv,X05,crude_percent
+Supplementary Table S15 (continued),"Liu 2010 only, 1 event, N 368",0.01,entrapment_exploratory_sets.csv,X05,exact_lower
+Supplementary Table S15 (continued),"Liu 2010 only, 1 event, N 368",1.50,entrapment_exploratory_sets.csv,X05,exact_upper
+Supplementary Table S15 (continued),"Liu 2010 only, 1 event, N 368",1.28,entrapment_exploratory_sets.csv,X05,exact_one_sided_upper
+Supplementary Table S15 (continued),"Liu 2010 only, 1 event, N 371",6,entrapment_exploratory_sets.csv,X06,k
+Supplementary Table S15 (continued),"Liu 2010 only, 1 event, N 371",1,entrapment_exploratory_sets.csv,X06,events
+Supplementary Table S15 (continued),"Liu 2010 only, 1 event, N 371",371,entrapment_exploratory_sets.csv,X06,patients
+Supplementary Table S15 (continued),"Liu 2010 only, 1 event, N 371",0.27,entrapment_exploratory_sets.csv,X06,crude_percent
+Supplementary Table S15 (continued),"Liu 2010 only, 1 event, N 371",0.01,entrapment_exploratory_sets.csv,X06,exact_lower
+Supplementary Table S15 (continued),"Liu 2010 only, 1 event, N 371",1.49,entrapment_exploratory_sets.csv,X06,exact_upper
+Supplementary Table S15 (continued),"Liu 2010 only, 1 event, N 371",1.27,entrapment_exploratory_sets.csv,X06,exact_one_sided_upper
+Supplementary Table S15 (continued),"Wang 2009 only, 1 event, N 362",6,entrapment_exploratory_sets.csv,X07,k
+Supplementary Table S15 (continued),"Wang 2009 only, 1 event, N 362",1,entrapment_exploratory_sets.csv,X07,events
+Supplementary Table S15 (continued),"Wang 2009 only, 1 event, N 362",362,entrapment_exploratory_sets.csv,X07,patients
+Supplementary Table S15 (continued),"Wang 2009 only, 1 event, N 362",0.28,entrapment_exploratory_sets.csv,X07,crude_percent
+Supplementary Table S15 (continued),"Wang 2009 only, 1 event, N 362",0.01,entrapment_exploratory_sets.csv,X07,exact_lower
+Supplementary Table S15 (continued),"Wang 2009 only, 1 event, N 362",1.53,entrapment_exploratory_sets.csv,X07,exact_upper
+Supplementary Table S15 (continued),"Wang 2009 only, 1 event, N 362",1.30,entrapment_exploratory_sets.csv,X07,exact_one_sided_upper
+Supplementary Table S15 (continued),"Wang 2009 only, 1 event, N 365",6,entrapment_exploratory_sets.csv,X08,k
+Supplementary Table S15 (continued),"Wang 2009 only, 1 event, N 365",1,entrapment_exploratory_sets.csv,X08,events
+Supplementary Table S15 (continued),"Wang 2009 only, 1 event, N 365",365,entrapment_exploratory_sets.csv,X08,patients
+Supplementary Table S15 (continued),"Wang 2009 only, 1 event, N 365",0.27,entrapment_exploratory_sets.csv,X08,crude_percent
+Supplementary Table S15 (continued),"Wang 2009 only, 1 event, N 365",0.01,entrapment_exploratory_sets.csv,X08,exact_lower
+Supplementary Table S15 (continued),"Wang 2009 only, 1 event, N 365",1.52,entrapment_exploratory_sets.csv,X08,exact_upper
+Supplementary Table S15 (continued),"Wang 2009 only, 1 event, N 365",1.29,entrapment_exploratory_sets.csv,X08,exact_one_sided_upper
+Supplementary Table S15 (continued),"Wang 2009 only, 1 event, N 369",6,entrapment_exploratory_sets.csv,X09,k
+Supplementary Table S15 (continued),"Wang 2009 only, 1 event, N 369",1,entrapment_exploratory_sets.csv,X09,events
+Supplementary Table S15 (continued),"Wang 2009 only, 1 event, N 369",369,entrapment_exploratory_sets.csv,X09,patients
+Supplementary Table S15 (continued),"Wang 2009 only, 1 event, N 369",0.27,entrapment_exploratory_sets.csv,X09,crude_percent
+Supplementary Table S15 (continued),"Wang 2009 only, 1 event, N 369",0.01,entrapment_exploratory_sets.csv,X09,exact_lower
+Supplementary Table S15 (continued),"Wang 2009 only, 1 event, N 369",1.50,entrapment_exploratory_sets.csv,X09,exact_upper
+Supplementary Table S15 (continued),"Wang 2009 only, 1 event, N 369",1.28,entrapment_exploratory_sets.csv,X09,exact_one_sided_upper
+Supplementary Table S15 (continued),"Wang 2009 and Liu 2010, 1 shared event, N 352",7,entrapment_exploratory_sets.csv,X10,k
+Supplementary Table S15 (continued),"Wang 2009 and Liu 2010, 1 shared event, N 352",1,entrapment_exploratory_sets.csv,X10,events
+Supplementary Table S15 (continued),"Wang 2009 and Liu 2010, 1 shared event, N 352",352,entrapment_exploratory_sets.csv,X10,patients
+Supplementary Table S15 (continued),"Wang 2009 and Liu 2010, 1 shared event, N 352",0.28,entrapment_exploratory_sets.csv,X10,crude_percent
+Supplementary Table S15 (continued),"Wang 2009 and Liu 2010, 1 shared event, N 352",0.01,entrapment_exploratory_sets.csv,X10,exact_lower
+Supplementary Table S15 (continued),"Wang 2009 and Liu 2010, 1 shared event, N 352",1.57,entrapment_exploratory_sets.csv,X10,exact_upper
+Supplementary Table S15 (continued),"Wang 2009 and Liu 2010, 1 shared event, N 352",1.34,entrapment_exploratory_sets.csv,X10,exact_one_sided_upper
+Supplementary Table S15 (continued),"Wang 2009 and Liu 2010, 1 shared event, N 371",7,entrapment_exploratory_sets.csv,X11,k
+Supplementary Table S15 (continued),"Wang 2009 and Liu 2010, 1 shared event, N 371",1,entrapment_exploratory_sets.csv,X11,events
+Supplementary Table S15 (continued),"Wang 2009 and Liu 2010, 1 shared event, N 371",371,entrapment_exploratory_sets.csv,X11,patients
+Supplementary Table S15 (continued),"Wang 2009 and Liu 2010, 1 shared event, N 371",0.27,entrapment_exploratory_sets.csv,X11,crude_percent
+Supplementary Table S15 (continued),"Wang 2009 and Liu 2010, 1 shared event, N 371",0.01,entrapment_exploratory_sets.csv,X11,exact_lower
+Supplementary Table S15 (continued),"Wang 2009 and Liu 2010, 1 shared event, N 371",1.49,entrapment_exploratory_sets.csv,X11,exact_upper
+Supplementary Table S15 (continued),"Wang 2009 and Liu 2010, 1 shared event, N 371",1.27,entrapment_exploratory_sets.csv,X11,exact_one_sided_upper
+Supplementary Table S15 (continued),"Wang 2009 and Liu 2010, 2 events, N 396",7,entrapment_exploratory_sets.csv,X12,k
+Supplementary Table S15 (continued),"Wang 2009 and Liu 2010, 2 events, N 396",2,entrapment_exploratory_sets.csv,X12,events
+Supplementary Table S15 (continued),"Wang 2009 and Liu 2010, 2 events, N 396",396,entrapment_exploratory_sets.csv,X12,patients
+Supplementary Table S15 (continued),"Wang 2009 and Liu 2010, 2 events, N 396",0.51,entrapment_exploratory_sets.csv,X12,crude_percent
+Supplementary Table S15 (continued),"Wang 2009 and Liu 2010, 2 events, N 396",0.06,entrapment_exploratory_sets.csv,X12,exact_lower
+Supplementary Table S15 (continued),"Wang 2009 and Liu 2010, 2 events, N 396",1.81,entrapment_exploratory_sets.csv,X12,exact_upper
+Supplementary Table S15 (continued),"Wang 2009 and Liu 2010, 2 events, N 396",1.58,entrapment_exploratory_sets.csv,X12,exact_one_sided_upper
+Supplementary Table S15 (continued),"Wang 2009 and Liu 2010, 2 events, N 407",7,entrapment_exploratory_sets.csv,X13,k
+Supplementary Table S15 (continued),"Wang 2009 and Liu 2010, 2 events, N 407",2,entrapment_exploratory_sets.csv,X13,events
+Supplementary Table S15 (continued),"Wang 2009 and Liu 2010, 2 events, N 407",407,entrapment_exploratory_sets.csv,X13,patients
+Supplementary Table S15 (continued),"Wang 2009 and Liu 2010, 2 events, N 407",0.49,entrapment_exploratory_sets.csv,X13,crude_percent
+Supplementary Table S15 (continued),"Wang 2009 and Liu 2010, 2 events, N 407",0.06,entrapment_exploratory_sets.csv,X13,exact_lower
+Supplementary Table S15 (continued),"Wang 2009 and Liu 2010, 2 events, N 407",1.76,entrapment_exploratory_sets.csv,X13,exact_upper
+Supplementary Table S15 (continued),"Wang 2009 and Liu 2010, 2 events, N 407",1.54,entrapment_exploratory_sets.csv,X13,exact_one_sided_upper
+Supplementary Table S15 (continued),"Wang 2009 and Liu 2010, 2 events, N 418",7,entrapment_exploratory_sets.csv,X14,k
+Supplementary Table S15 (continued),"Wang 2009 and Liu 2010, 2 events, N 418",2,entrapment_exploratory_sets.csv,X14,events
+Supplementary Table S15 (continued),"Wang 2009 and Liu 2010, 2 events, N 418",418,entrapment_exploratory_sets.csv,X14,patients
+Supplementary Table S15 (continued),"Wang 2009 and Liu 2010, 2 events, N 418",0.48,entrapment_exploratory_sets.csv,X14,crude_percent
+Supplementary Table S15 (continued),"Wang 2009 and Liu 2010, 2 events, N 418",0.06,entrapment_exploratory_sets.csv,X14,exact_lower
+Supplementary Table S15 (continued),"Wang 2009 and Liu 2010, 2 events, N 418",1.72,entrapment_exploratory_sets.csv,X14,exact_upper
+Supplementary Table S15 (continued),"Wang 2009 and Liu 2010, 2 events, N 418",1.50,entrapment_exploratory_sets.csv,X14,exact_one_sided_upper
+Supplementary Table S15 (continued),"Wang 2009 and Liu 2010, 2 events, N 422",7,entrapment_exploratory_sets.csv,X15,k
+Supplementary Table S15 (continued),"Wang 2009 and Liu 2010, 2 events, N 422",2,entrapment_exploratory_sets.csv,X15,events
+Supplementary Table S15 (continued),"Wang 2009 and Liu 2010, 2 events, N 422",422,entrapment_exploratory_sets.csv,X15,patients
+Supplementary Table S15 (continued),"Wang 2009 and Liu 2010, 2 events, N 422",0.47,entrapment_exploratory_sets.csv,X15,crude_percent
+Supplementary Table S15 (continued),"Wang 2009 and Liu 2010, 2 events, N 422",0.06,entrapment_exploratory_sets.csv,X15,exact_lower
+Supplementary Table S15 (continued),"Wang 2009 and Liu 2010, 2 events, N 422",1.70,entrapment_exploratory_sets.csv,X15,exact_upper
+Supplementary Table S15 (continued),"Wang 2009 and Liu 2010, 2 events, N 422",1.48,entrapment_exploratory_sets.csv,X15,exact_one_sided_upper
+Supplementary Table S15 (continued),"Enriquez 2017 only, no event inferred (0 of 20), N 338",6,entrapment_exploratory_sets.csv,X16,k
+Supplementary Table S15 (continued),"Enriquez 2017 only, no event inferred (0 of 20), N 338",0,entrapment_exploratory_sets.csv,X16,events
+Supplementary Table S15 (continued),"Enriquez 2017 only, no event inferred (0 of 20), N 338",338,entrapment_exploratory_sets.csv,X16,patients
+Supplementary Table S15 (continued),"Enriquez 2017 only, no event inferred (0 of 20), N 338",0.00,entrapment_exploratory_sets.csv,X16,crude_percent
+Supplementary Table S15 (continued),"Enriquez 2017 only, no event inferred (0 of 20), N 338",0.00,entrapment_exploratory_sets.csv,X16,exact_lower
+Supplementary Table S15 (continued),"Enriquez 2017 only, no event inferred (0 of 20), N 338",1.09,entrapment_exploratory_sets.csv,X16,exact_upper
+Supplementary Table S15 (continued),"Enriquez 2017 only, no event inferred (0 of 20), N 338",0.88,entrapment_exploratory_sets.csv,X16,exact_one_sided_upper
+Supplementary Table S15 (continued),"Enriquez 2017 only, no event inferred (0 of 20), N 338",0.89,entrapment_exploratory_sets.csv,X16,rule_of_three
+Supplementary Table S15 (continued),"Enriquez 2017 only, no event inferred (0 of 21), N 339",6,entrapment_exploratory_sets.csv,X17,k
+Supplementary Table S15 (continued),"Enriquez 2017 only, no event inferred (0 of 21), N 339",0,entrapment_exploratory_sets.csv,X17,events
+Supplementary Table S15 (continued),"Enriquez 2017 only, no event inferred (0 of 21), N 339",339,entrapment_exploratory_sets.csv,X17,patients
+Supplementary Table S15 (continued),"Enriquez 2017 only, no event inferred (0 of 21), N 339",0.00,entrapment_exploratory_sets.csv,X17,crude_percent
+Supplementary Table S15 (continued),"Enriquez 2017 only, no event inferred (0 of 21), N 339",0.00,entrapment_exploratory_sets.csv,X17,exact_lower
+Supplementary Table S15 (continued),"Enriquez 2017 only, no event inferred (0 of 21), N 339",1.08,entrapment_exploratory_sets.csv,X17,exact_upper
+Supplementary Table S15 (continued),"Enriquez 2017 only, no event inferred (0 of 21), N 339",0.88,entrapment_exploratory_sets.csv,X17,exact_one_sided_upper
+Supplementary Table S15 (continued),"Enriquez 2017 only, no event inferred (0 of 21), N 339",0.88,entrapment_exploratory_sets.csv,X17,rule_of_three
+Supplementary Table S15 (continued),"Enriquez 2017 (0 of 20) plus Wang 2009 and Liu 2010, 2 events, N 416",8,entrapment_exploratory_sets.csv,X18,k
+Supplementary Table S15 (continued),"Enriquez 2017 (0 of 20) plus Wang 2009 and Liu 2010, 2 events, N 416",2,entrapment_exploratory_sets.csv,X18,events
+Supplementary Table S15 (continued),"Enriquez 2017 (0 of 20) plus Wang 2009 and Liu 2010, 2 events, N 416",416,entrapment_exploratory_sets.csv,X18,patients
+Supplementary Table S15 (continued),"Enriquez 2017 (0 of 20) plus Wang 2009 and Liu 2010, 2 events, N 416",0.48,entrapment_exploratory_sets.csv,X18,crude_percent
+Supplementary Table S15 (continued),"Enriquez 2017 (0 of 20) plus Wang 2009 and Liu 2010, 2 events, N 416",0.06,entrapment_exploratory_sets.csv,X18,exact_lower
+Supplementary Table S15 (continued),"Enriquez 2017 (0 of 20) plus Wang 2009 and Liu 2010, 2 events, N 416",1.73,entrapment_exploratory_sets.csv,X18,exact_upper
+Supplementary Table S15 (continued),"Enriquez 2017 (0 of 20) plus Wang 2009 and Liu 2010, 2 events, N 416",1.51,entrapment_exploratory_sets.csv,X18,exact_one_sided_upper
+Supplementary Table S15 (continued),"Enriquez 2017 (0 of 20) plus Wang 2009 and Liu 2010, 2 events, N 438",8,entrapment_exploratory_sets.csv,X19,k
+Supplementary Table S15 (continued),"Enriquez 2017 (0 of 20) plus Wang 2009 and Liu 2010, 2 events, N 438",2,entrapment_exploratory_sets.csv,X19,events
+Supplementary Table S15 (continued),"Enriquez 2017 (0 of 20) plus Wang 2009 and Liu 2010, 2 events, N 438",438,entrapment_exploratory_sets.csv,X19,patients
+Supplementary Table S15 (continued),"Enriquez 2017 (0 of 20) plus Wang 2009 and Liu 2010, 2 events, N 438",0.46,entrapment_exploratory_sets.csv,X19,crude_percent
+Supplementary Table S15 (continued),"Enriquez 2017 (0 of 20) plus Wang 2009 and Liu 2010, 2 events, N 438",0.06,entrapment_exploratory_sets.csv,X19,exact_lower
+Supplementary Table S15 (continued),"Enriquez 2017 (0 of 20) plus Wang 2009 and Liu 2010, 2 events, N 438",1.64,entrapment_exploratory_sets.csv,X19,exact_upper
+Supplementary Table S15 (continued),"Enriquez 2017 (0 of 20) plus Wang 2009 and Liu 2010, 2 events, N 438",1.43,entrapment_exploratory_sets.csv,X19,exact_one_sided_upper
+Supplementary Table S15 (continued),"Enriquez 2017 (0 of 20) plus Wang 2009 and Liu 2010, 2 events, N 442",8,entrapment_exploratory_sets.csv,X20,k
+Supplementary Table S15 (continued),"Enriquez 2017 (0 of 20) plus Wang 2009 and Liu 2010, 2 events, N 442",2,entrapment_exploratory_sets.csv,X20,events
+Supplementary Table S15 (continued),"Enriquez 2017 (0 of 20) plus Wang 2009 and Liu 2010, 2 events, N 442",442,entrapment_exploratory_sets.csv,X20,patients
+Supplementary Table S15 (continued),"Enriquez 2017 (0 of 20) plus Wang 2009 and Liu 2010, 2 events, N 442",0.45,entrapment_exploratory_sets.csv,X20,crude_percent
+Supplementary Table S15 (continued),"Enriquez 2017 (0 of 20) plus Wang 2009 and Liu 2010, 2 events, N 442",0.05,entrapment_exploratory_sets.csv,X20,exact_lower
+Supplementary Table S15 (continued),"Enriquez 2017 (0 of 20) plus Wang 2009 and Liu 2010, 2 events, N 442",1.62,entrapment_exploratory_sets.csv,X20,exact_upper
+Supplementary Table S15 (continued),"Enriquez 2017 (0 of 20) plus Wang 2009 and Liu 2010, 2 events, N 442",1.42,entrapment_exploratory_sets.csv,X20,exact_one_sided_upper
+Supplementary Table S15 (continued),"Enriquez 2017 (0 of 20) plus Wang 2009 and Liu 2010, 1 shared event, N 372",8,entrapment_exploratory_sets.csv,X21,k
+Supplementary Table S15 (continued),"Enriquez 2017 (0 of 20) plus Wang 2009 and Liu 2010, 1 shared event, N 372",1,entrapment_exploratory_sets.csv,X21,events
+Supplementary Table S15 (continued),"Enriquez 2017 (0 of 20) plus Wang 2009 and Liu 2010, 1 shared event, N 372",372,entrapment_exploratory_sets.csv,X21,patients
+Supplementary Table S15 (continued),"Enriquez 2017 (0 of 20) plus Wang 2009 and Liu 2010, 1 shared event, N 372",0.27,entrapment_exploratory_sets.csv,X21,crude_percent
+Supplementary Table S15 (continued),"Enriquez 2017 (0 of 20) plus Wang 2009 and Liu 2010, 1 shared event, N 372",0.01,entrapment_exploratory_sets.csv,X21,exact_lower
+Supplementary Table S15 (continued),"Enriquez 2017 (0 of 20) plus Wang 2009 and Liu 2010, 1 shared event, N 372",1.49,entrapment_exploratory_sets.csv,X21,exact_upper
+Supplementary Table S15 (continued),"Enriquez 2017 (0 of 20) plus Wang 2009 and Liu 2010, 1 shared event, N 372",1.27,entrapment_exploratory_sets.csv,X21,exact_one_sided_upper
+Supplementary Table S15 (continued),"Enriquez 2017 (0 of 20) plus Wang 2009 and Liu 2010, 1 shared event, N 391",8,entrapment_exploratory_sets.csv,X22,k
+Supplementary Table S15 (continued),"Enriquez 2017 (0 of 20) plus Wang 2009 and Liu 2010, 1 shared event, N 391",1,entrapment_exploratory_sets.csv,X22,events
+Supplementary Table S15 (continued),"Enriquez 2017 (0 of 20) plus Wang 2009 and Liu 2010, 1 shared event, N 391",391,entrapment_exploratory_sets.csv,X22,patients
+Supplementary Table S15 (continued),"Enriquez 2017 (0 of 20) plus Wang 2009 and Liu 2010, 1 shared event, N 391",0.26,entrapment_exploratory_sets.csv,X22,crude_percent
+Supplementary Table S15 (continued),"Enriquez 2017 (0 of 20) plus Wang 2009 and Liu 2010, 1 shared event, N 391",0.01,entrapment_exploratory_sets.csv,X22,exact_lower
+Supplementary Table S15 (continued),"Enriquez 2017 (0 of 20) plus Wang 2009 and Liu 2010, 1 shared event, N 391",1.42,entrapment_exploratory_sets.csv,X22,exact_upper
+Supplementary Table S15 (continued),"Enriquez 2017 (0 of 20) plus Wang 2009 and Liu 2010, 1 shared event, N 391",1.21,entrapment_exploratory_sets.csv,X22,exact_one_sided_upper
+Supplementary Table S15 (continued),"Enriquez 2017 worst case (1 of 21 assumed entrapment), N 339",6,entrapment_exploratory_sets.csv,X23,k
+Supplementary Table S15 (continued),"Enriquez 2017 worst case (1 of 21 assumed entrapment), N 339",1,entrapment_exploratory_sets.csv,X23,events
+Supplementary Table S15 (continued),"Enriquez 2017 worst case (1 of 21 assumed entrapment), N 339",339,entrapment_exploratory_sets.csv,X23,patients
+Supplementary Table S15 (continued),"Enriquez 2017 worst case (1 of 21 assumed entrapment), N 339",0.29,entrapment_exploratory_sets.csv,X23,crude_percent
+Supplementary Table S15 (continued),"Enriquez 2017 worst case (1 of 21 assumed entrapment), N 339",0.01,entrapment_exploratory_sets.csv,X23,exact_lower
+Supplementary Table S15 (continued),"Enriquez 2017 worst case (1 of 21 assumed entrapment), N 339",1.63,entrapment_exploratory_sets.csv,X23,exact_upper
+Supplementary Table S15 (continued),"Enriquez 2017 worst case (1 of 21 assumed entrapment), N 339",1.39,entrapment_exploratory_sets.csv,X23,exact_one_sided_upper
+Supplementary Table S15 (continued),"Enriquez 2017 worst case (1 of 21) plus Wang 2009 and Liu 2010, 1 shared event, N 373",8,entrapment_exploratory_sets.csv,X24,k
+Supplementary Table S15 (continued),"Enriquez 2017 worst case (1 of 21) plus Wang 2009 and Liu 2010, 1 shared event, N 373",2,entrapment_exploratory_sets.csv,X24,events
+Supplementary Table S15 (continued),"Enriquez 2017 worst case (1 of 21) plus Wang 2009 and Liu 2010, 1 shared event, N 373",373,entrapment_exploratory_sets.csv,X24,patients
+Supplementary Table S15 (continued),"Enriquez 2017 worst case (1 of 21) plus Wang 2009 and Liu 2010, 1 shared event, N 373",0.54,entrapment_exploratory_sets.csv,X24,crude_percent
+Supplementary Table S15 (continued),"Enriquez 2017 worst case (1 of 21) plus Wang 2009 and Liu 2010, 1 shared event, N 373",0.07,entrapment_exploratory_sets.csv,X24,exact_lower
+Supplementary Table S15 (continued),"Enriquez 2017 worst case (1 of 21) plus Wang 2009 and Liu 2010, 1 shared event, N 373",1.92,entrapment_exploratory_sets.csv,X24,exact_upper
+Supplementary Table S15 (continued),"Enriquez 2017 worst case (1 of 21) plus Wang 2009 and Liu 2010, 1 shared event, N 373",1.68,entrapment_exploratory_sets.csv,X24,exact_one_sided_upper
+Supplementary Table S15 (continued),"Enriquez 2017 worst case (1 of 21) plus Wang 2009 and Liu 2010, 1 shared event, N 392",8,entrapment_exploratory_sets.csv,X25,k
+Supplementary Table S15 (continued),"Enriquez 2017 worst case (1 of 21) plus Wang 2009 and Liu 2010, 1 shared event, N 392",2,entrapment_exploratory_sets.csv,X25,events
+Supplementary Table S15 (continued),"Enriquez 2017 worst case (1 of 21) plus Wang 2009 and Liu 2010, 1 shared event, N 392",392,entrapment_exploratory_sets.csv,X25,patients
+Supplementary Table S15 (continued),"Enriquez 2017 worst case (1 of 21) plus Wang 2009 and Liu 2010, 1 shared event, N 392",0.51,entrapment_exploratory_sets.csv,X25,crude_percent
+Supplementary Table S15 (continued),"Enriquez 2017 worst case (1 of 21) plus Wang 2009 and Liu 2010, 1 shared event, N 392",0.06,entrapment_exploratory_sets.csv,X25,exact_lower
+Supplementary Table S15 (continued),"Enriquez 2017 worst case (1 of 21) plus Wang 2009 and Liu 2010, 1 shared event, N 392",1.83,entrapment_exploratory_sets.csv,X25,exact_upper
+Supplementary Table S15 (continued),"Enriquez 2017 worst case (1 of 21) plus Wang 2009 and Liu 2010, 1 shared event, N 392",1.60,entrapment_exploratory_sets.csv,X25,exact_one_sided_upper
+Supplementary Table S15 (continued),"Enriquez 2017 worst case (1 of 21) plus Wang 2009 and Liu 2010, 2 events, N 417",8,entrapment_exploratory_sets.csv,X26,k
+Supplementary Table S15 (continued),"Enriquez 2017 worst case (1 of 21) plus Wang 2009 and Liu 2010, 2 events, N 417",3,entrapment_exploratory_sets.csv,X26,events
+Supplementary Table S15 (continued),"Enriquez 2017 worst case (1 of 21) plus Wang 2009 and Liu 2010, 2 events, N 417",417,entrapment_exploratory_sets.csv,X26,patients
+Supplementary Table S15 (continued),"Enriquez 2017 worst case (1 of 21) plus Wang 2009 and Liu 2010, 2 events, N 417",0.72,entrapment_exploratory_sets.csv,X26,crude_percent
+Supplementary Table S15 (continued),"Enriquez 2017 worst case (1 of 21) plus Wang 2009 and Liu 2010, 2 events, N 417",0.15,entrapment_exploratory_sets.csv,X26,exact_lower
+Supplementary Table S15 (continued),"Enriquez 2017 worst case (1 of 21) plus Wang 2009 and Liu 2010, 2 events, N 417",2.09,entrapment_exploratory_sets.csv,X26,exact_upper
+Supplementary Table S15 (continued),"Enriquez 2017 worst case (1 of 21) plus Wang 2009 and Liu 2010, 2 events, N 417",1.85,entrapment_exploratory_sets.csv,X26,exact_one_sided_upper
+Supplementary Table S15 (continued),"Enriquez 2017 worst case (1 of 21) plus Wang 2009 and Liu 2010, 2 events, N 439",8,entrapment_exploratory_sets.csv,X27,k
+Supplementary Table S15 (continued),"Enriquez 2017 worst case (1 of 21) plus Wang 2009 and Liu 2010, 2 events, N 439",3,entrapment_exploratory_sets.csv,X27,events
+Supplementary Table S15 (continued),"Enriquez 2017 worst case (1 of 21) plus Wang 2009 and Liu 2010, 2 events, N 439",439,entrapment_exploratory_sets.csv,X27,patients
+Supplementary Table S15 (continued),"Enriquez 2017 worst case (1 of 21) plus Wang 2009 and Liu 2010, 2 events, N 439",0.68,entrapment_exploratory_sets.csv,X27,crude_percent
+Supplementary Table S15 (continued),"Enriquez 2017 worst case (1 of 21) plus Wang 2009 and Liu 2010, 2 events, N 439",0.14,entrapment_exploratory_sets.csv,X27,exact_lower
+Supplementary Table S15 (continued),"Enriquez 2017 worst case (1 of 21) plus Wang 2009 and Liu 2010, 2 events, N 439",1.98,entrapment_exploratory_sets.csv,X27,exact_upper
+Supplementary Table S15 (continued),"Enriquez 2017 worst case (1 of 21) plus Wang 2009 and Liu 2010, 2 events, N 439",1.76,entrapment_exploratory_sets.csv,X27,exact_one_sided_upper
+Supplementary Table S15 (continued),"Enriquez 2017 worst case (1 of 21) plus Wang 2009 and Liu 2010, 2 events, N 443",8,entrapment_exploratory_sets.csv,X28,k
+Supplementary Table S15 (continued),"Enriquez 2017 worst case (1 of 21) plus Wang 2009 and Liu 2010, 2 events, N 443",3,entrapment_exploratory_sets.csv,X28,events
+Supplementary Table S15 (continued),"Enriquez 2017 worst case (1 of 21) plus Wang 2009 and Liu 2010, 2 events, N 443",443,entrapment_exploratory_sets.csv,X28,patients
+Supplementary Table S15 (continued),"Enriquez 2017 worst case (1 of 21) plus Wang 2009 and Liu 2010, 2 events, N 443",0.68,entrapment_exploratory_sets.csv,X28,crude_percent
+Supplementary Table S15 (continued),"Enriquez 2017 worst case (1 of 21) plus Wang 2009 and Liu 2010, 2 events, N 443",0.14,entrapment_exploratory_sets.csv,X28,exact_lower
+Supplementary Table S15 (continued),"Enriquez 2017 worst case (1 of 21) plus Wang 2009 and Liu 2010, 2 events, N 443",1.97,entrapment_exploratory_sets.csv,X28,exact_upper
+Supplementary Table S15 (continued),"Enriquez 2017 worst case (1 of 21) plus Wang 2009 and Liu 2010, 2 events, N 443",1.74,entrapment_exploratory_sets.csv,X28,exact_one_sided_upper
+Supplementary Table S10,Main: Bai 2014 and Lakkireddy 2011 counted once,5,prosthesis_group_results.csv,entrapment_main,k
+Supplementary Table S10,Main: Bai 2014 and Lakkireddy 2011 counted once,318,prosthesis_group_results.csv,entrapment_main,patients
+Supplementary Table S10,Main: Bai 2014 and Lakkireddy 2011 counted once,0,prosthesis_group_results.csv,entrapment_main,events
+Supplementary Table S10,Main: Bai 2014 and Lakkireddy 2011 counted once,0.94,prosthesis_group_results.csv,entrapment_main,rule_of_three
+Supplementary Table S10,Main: Bai 2014 and Lakkireddy 2011 counted once,0.94,prosthesis_group_results.csv,entrapment_main,exact_one_sided_upper
+Supplementary Table S10,Main: Bai 2014 and Lakkireddy 2011 counted once,1.15,prosthesis_group_results.csv,entrapment_main,exact_upper
+Supplementary Table S10,Both Bai 2014 and Lakkireddy 2011 (sensitivity),6,prosthesis_group_results.csv,entrapment_both_reports,k
+Supplementary Table S10,Both Bai 2014 and Lakkireddy 2011 (sensitivity),363,prosthesis_group_results.csv,entrapment_both_reports,patients
+Supplementary Table S10,Both Bai 2014 and Lakkireddy 2011 (sensitivity),0,prosthesis_group_results.csv,entrapment_both_reports,events
+Supplementary Table S10,Both Bai 2014 and Lakkireddy 2011 (sensitivity),0.83,prosthesis_group_results.csv,entrapment_both_reports,rule_of_three
+Supplementary Table S10,Both Bai 2014 and Lakkireddy 2011 (sensitivity),0.82,prosthesis_group_results.csv,entrapment_both_reports,exact_one_sided_upper
+Supplementary Table S10,Both Bai 2014 and Lakkireddy 2011 (sensitivity),1.01,prosthesis_group_results.csv,entrapment_both_reports,exact_upper
+Supplementary Table S11,Stroke or transient ischemic attack,2,safety_events_vs_controls.csv,stroke_or_tia,k
+Supplementary Table S11,Stroke or transient ischemic attack,322,safety_events_vs_controls.csv,stroke_or_tia,patients
+Supplementary Table S11,Stroke or transient ischemic attack,1,safety_events_vs_controls.csv,stroke_or_tia,events_prosthesis
+Supplementary Table S11,Stroke or transient ischemic attack,108,safety_events_vs_controls.csv,stroke_or_tia,patients_prosthesis
+Supplementary Table S11,Stroke or transient ischemic attack,0,safety_events_vs_controls.csv,stroke_or_tia,events_control
+Supplementary Table S11,Stroke or transient ischemic attack,214,safety_events_vs_controls.csv,stroke_or_tia,patients_control
+Supplementary Table S11,Cardiac tamponade or pericardial effusion needing intervention,3,safety_events_vs_controls.csv,tamponade_or_effusion,k
+Supplementary Table S11,Cardiac tamponade or pericardial effusion needing intervention,422,safety_events_vs_controls.csv,tamponade_or_effusion,patients
+Supplementary Table S11,Cardiac tamponade or pericardial effusion needing intervention,1,safety_events_vs_controls.csv,tamponade_or_effusion,events_prosthesis
+Supplementary Table S11,Cardiac tamponade or pericardial effusion needing intervention,158,safety_events_vs_controls.csv,tamponade_or_effusion,patients_prosthesis
+Supplementary Table S11,Cardiac tamponade or pericardial effusion needing intervention,2,safety_events_vs_controls.csv,tamponade_or_effusion,events_control
+Supplementary Table S11,Cardiac tamponade or pericardial effusion needing intervention,264,safety_events_vs_controls.csv,tamponade_or_effusion,patients_control
+Supplementary Table S8,"Bai 2014, 12 months after one procedure, prosthesis",42.2,efficacy_exact_intervals.csv,Bai 2014 | 12 months after one procedure | prosthesis,percent
+Supplementary Table S8,"Bai 2014, 12 months after one procedure, prosthesis",32.8,efficacy_exact_intervals.csv,Bai 2014 | 12 months after one procedure | prosthesis,exact_lower
+Supplementary Table S8,"Bai 2014, 12 months after one procedure, prosthesis",52.0,efficacy_exact_intervals.csv,Bai 2014 | 12 months after one procedure | prosthesis,exact_upper
+Supplementary Table S8,"Hussein 2011, 24 months after one procedure, prosthesis",50.6,efficacy_exact_intervals.csv,Hussein 2011 | 24 months after one procedure | prosthesis,percent
+Supplementary Table S8,"Hussein 2011, 24 months after one procedure, prosthesis",39.3,efficacy_exact_intervals.csv,Hussein 2011 | 24 months after one procedure | prosthesis,exact_lower
+Supplementary Table S8,"Hussein 2011, 24 months after one procedure, prosthesis",61.9,efficacy_exact_intervals.csv,Hussein 2011 | 24 months after one procedure | prosthesis,exact_upper
+Supplementary Table S8,"Deng 2015, after one procedure, prosthesis",62.1,efficacy_exact_intervals.csv,Deng 2015 | after one procedure | prosthesis,percent
+Supplementary Table S8,"Deng 2015, after one procedure, prosthesis",42.3,efficacy_exact_intervals.csv,Deng 2015 | after one procedure | prosthesis,exact_lower
+Supplementary Table S8,"Deng 2015, after one procedure, prosthesis",79.3,efficacy_exact_intervals.csv,Deng 2015 | after one procedure | prosthesis,exact_upper
+Supplementary Table S8,"Deng 2015, after one procedure, control",69.0,efficacy_exact_intervals.csv,Deng 2015 | after one procedure | control,percent
+Supplementary Table S8,"Deng 2015, after one procedure, control",49.2,efficacy_exact_intervals.csv,Deng 2015 | after one procedure | control,exact_lower
+Supplementary Table S8,"Deng 2015, after one procedure, control",84.7,efficacy_exact_intervals.csv,Deng 2015 | after one procedure | control,exact_upper
+Supplementary Table S8,"Lakkireddy 2011, 12 months, repeat ablations included, prosthesis",80.0,efficacy_exact_intervals.csv,"Lakkireddy 2011 | 12 months, repeat ablations included | prosthesis",percent
+Supplementary Table S8,"Lakkireddy 2011, 12 months, repeat ablations included, prosthesis",66.3,efficacy_exact_intervals.csv,"Lakkireddy 2011 | 12 months, repeat ablations included | prosthesis",exact_lower
+Supplementary Table S8,"Lakkireddy 2011, 12 months, repeat ablations included, prosthesis",90.0,efficacy_exact_intervals.csv,"Lakkireddy 2011 | 12 months, repeat ablations included | prosthesis",exact_upper
+Supplementary Table S8,"Lakkireddy 2011, 12 months, repeat ablations included, control",82.0,efficacy_exact_intervals.csv,"Lakkireddy 2011 | 12 months, repeat ablations included | control",percent
+Supplementary Table S8,"Lakkireddy 2011, 12 months, repeat ablations included, control",68.6,efficacy_exact_intervals.csv,"Lakkireddy 2011 | 12 months, repeat ablations included | control",exact_lower
+Supplementary Table S8,"Lakkireddy 2011, 12 months, repeat ablations included, control",91.4,efficacy_exact_intervals.csv,"Lakkireddy 2011 | 12 months, repeat ablations included | control",exact_upper
+Supplementary Table S8,"Almorad 2022, after one procedure, prosthesis",31.7,efficacy_exact_intervals.csv,Almorad 2022 | after one procedure | prosthesis,percent
+Supplementary Table S8,"Almorad 2022, after one procedure, prosthesis",20.3,efficacy_exact_intervals.csv,Almorad 2022 | after one procedure | prosthesis,exact_lower
+Supplementary Table S8,"Almorad 2022, after one procedure, prosthesis",45.0,efficacy_exact_intervals.csv,Almorad 2022 | after one procedure | prosthesis,exact_upper
+Supplementary Table S8,"Almorad 2022, after one procedure, off antiarrhythmic drugs, prosthesis",15.0,efficacy_exact_intervals.csv,"Almorad 2022 | after one procedure, off antiarrhythmic drugs | prosthesis",percent
+Supplementary Table S8,"Almorad 2022, after one procedure, off antiarrhythmic drugs, prosthesis",7.1,efficacy_exact_intervals.csv,"Almorad 2022 | after one procedure, off antiarrhythmic drugs | prosthesis",exact_lower
+Supplementary Table S8,"Almorad 2022, after one procedure, off antiarrhythmic drugs, prosthesis",26.6,efficacy_exact_intervals.csv,"Almorad 2022 | after one procedure, off antiarrhythmic drugs | prosthesis",exact_upper
+Supplementary Table S8,"Scacciavillani 2025, mean follow-up, prosthesis",76.7,efficacy_exact_intervals.csv,Scacciavillani 2025 | mean follow-up | prosthesis,percent
+Supplementary Table S8,"Scacciavillani 2025, mean follow-up, prosthesis",57.7,efficacy_exact_intervals.csv,Scacciavillani 2025 | mean follow-up | prosthesis,exact_lower
+Supplementary Table S8,"Scacciavillani 2025, mean follow-up, prosthesis",90.1,efficacy_exact_intervals.csv,Scacciavillani 2025 | mean follow-up | prosthesis,exact_upper
+Abstract,"Freedom from arrhythmia at the planned time point, Bai 2014",42,efficacy_exact_intervals.csv,Bai 2014 | 12 months after one procedure | prosthesis,percent
+Abstract,"Freedom from AF at the planned time point, Lang 2005",73,efficacy_exact_intervals.csv,"Lang 2005 | end of follow-up, planned 12 months after the blanking period | prosthesis",percent
+Abstract,"Entrapment, main analysis",318,prosthesis_group_results.csv,entrapment_main,patients
+Abstract,"Entrapment, main analysis",0.94,prosthesis_group_results.csv,entrapment_main,exact_one_sided_upper
+Abstract,"Repeat ablation, prosthesis groups",34.7,prosthesis_group_results.csv,repeat_main,estimate
+Abstract,"Repeat ablation, prosthesis groups",18.6,prosthesis_group_results.csv,repeat_main,ci_lower
+Abstract,"Repeat ablation, prosthesis groups",55.3,prosthesis_group_results.csv,repeat_main,ci_upper
+Abstract,"Repeat ablation, prosthesis groups",305,prosthesis_group_results.csv,repeat_main,patients
+"Main text, Results","Entrapment, main analysis",318,prosthesis_group_results.csv,entrapment_main,patients
+"Main text, Results","Entrapment, main analysis",0.94,prosthesis_group_results.csv,entrapment_main,exact_one_sided_upper
+"Main text, Results","Entrapment, with Wang 2009 and Liu 2010 (44 and 34 patients)",396,entrapment_exploratory_sets.csv,X12,patients
+"Main text, Results","Entrapment, with Wang 2009 and Liu 2010 (44 and 34 patients)",1.58,entrapment_exploratory_sets.csv,X12,exact_one_sided_upper
+"Main text, Results","Entrapment, without the mixed-group studies",275,prosthesis_group_results.csv,entrapment_standard,patients
+"Main text, Results","Entrapment, without the mixed-group studies",1.08,prosthesis_group_results.csv,entrapment_standard,exact_one_sided_upper
+"Main text, Results","Tamponade, main analysis",0.46,prosthesis_group_results.csv,tamponade_main,estimate
+"Main text, Results","Tamponade, main analysis",0.03,prosthesis_group_results.csv,tamponade_main,ci_lower
+"Main text, Results","Tamponade, main analysis",6.08,prosthesis_group_results.csv,tamponade_main,ci_upper
+"Main text, Results","Stroke or TIA, main analysis",0.58,prosthesis_group_results.csv,stroke_main,estimate
+"Main text, Results","Stroke or TIA, main analysis",0.15,prosthesis_group_results.csv,stroke_main,ci_lower
+"Main text, Results","Stroke or TIA, main analysis",2.29,prosthesis_group_results.csv,stroke_main,ci_upper
+"Main text, Results","Tamponade, without the mixed-group studies",0.58,prosthesis_group_results.csv,tamponade_standard,estimate
+"Main text, Results","Tamponade, without the mixed-group studies",0.05,prosthesis_group_results.csv,tamponade_standard,ci_lower
+"Main text, Results","Tamponade, without the mixed-group studies",5.78,prosthesis_group_results.csv,tamponade_standard,ci_upper
+"Main text, Results","Tamponade, without the mixed-group studies",302,prosthesis_group_results.csv,tamponade_standard,patients
+"Main text, Results","Stroke or TIA, without the mixed-group studies",0.66,prosthesis_group_results.csv,stroke_standard,estimate
+"Main text, Results","Stroke or TIA, without the mixed-group studies",0.17,prosthesis_group_results.csv,stroke_standard,ci_lower
+"Main text, Results","Stroke or TIA, without the mixed-group studies",2.61,prosthesis_group_results.csv,stroke_standard,ci_upper
+"Main text, Results","Repeat ablation, prosthesis groups",34.7,prosthesis_group_results.csv,repeat_main,estimate
+"Main text, Results","Repeat ablation, prosthesis groups",18.6,prosthesis_group_results.csv,repeat_main,ci_lower
+"Main text, Results","Repeat ablation, prosthesis groups",55.3,prosthesis_group_results.csv,repeat_main,ci_upper
+"Main text, Results","Repeat ablation, prosthesis groups",134,prosthesis_group_results.csv,repeat_main,events
+"Main text, Results","Repeat ablation, prosthesis groups",43.9,prosthesis_group_results.csv,repeat_main,crude_percent
+"Main text, Results","Repeat ablation, prosthesis groups versus controls",60,repeat_ablation_vs_controls.csv,"all four studies | inverse variance, REML, Wald",events_prosthesis
+"Main text, Results","Repeat ablation, prosthesis groups versus controls",186,repeat_ablation_vs_controls.csv,"all four studies | inverse variance, REML, Wald",patients_prosthesis
+"Main text, Results","Repeat ablation, prosthesis groups versus controls",57,repeat_ablation_vs_controls.csv,"all four studies | inverse variance, REML, Wald",events_control
+"Main text, Results","Repeat ablation, prosthesis groups versus controls",293,repeat_ablation_vs_controls.csv,"all four studies | inverse variance, REML, Wald",patients_control
+"Main text, Results","Repeat ablation, prosthesis groups versus controls",1.62,repeat_ablation_vs_controls.csv,"all four studies | inverse variance, REML, Wald",estimate
+"Main text, Results","Repeat ablation, prosthesis groups versus controls",1.18,repeat_ablation_vs_controls.csv,"all four studies | inverse variance, REML, Wald",ci_lower
+"Main text, Results","Repeat ablation, prosthesis groups versus controls",2.21,repeat_ablation_vs_controls.csv,"all four studies | inverse variance, REML, Wald",ci_upper
+"Main text, Results","Repeat ablation, wider interval",0.97,repeat_ablation_vs_controls.csv,"all four studies | Hartung-Knapp-Sidik-Jonkman, modified (q not below 1)",ci_lower
+"Main text, Results","Repeat ablation, wider interval",2.69,repeat_ablation_vs_controls.csv,"all four studies | Hartung-Knapp-Sidik-Jonkman, modified (q not below 1)",ci_upper
+"Main text, Results","Repeat ablation, without Hussein 2011",1.46,repeat_ablation_vs_controls.csv,"without Hussein 2011 | inverse variance, REML, Wald",estimate
+"Main text, Results","Repeat ablation, without Hussein 2011",0.92,repeat_ablation_vs_controls.csv,"without Hussein 2011 | inverse variance, REML, Wald",ci_lower
+"Main text, Results","Repeat ablation, without Hussein 2011",2.33,repeat_ablation_vs_controls.csv,"without Hussein 2011 | inverse variance, REML, Wald",ci_upper
+Table 4,"Repeat ablation, prosthesis groups versus controls",1.62,repeat_ablation_vs_controls.csv,"all four studies | inverse variance, REML, Wald",estimate
+Table 4,"Repeat ablation, prosthesis groups versus controls",1.18,repeat_ablation_vs_controls.csv,"all four studies | inverse variance, REML, Wald",ci_lower
+Table 4,"Repeat ablation, prosthesis groups versus controls",2.21,repeat_ablation_vs_controls.csv,"all four studies | inverse variance, REML, Wald",ci_upper
+Table 4,"Repeat ablation, wider interval",0.97,repeat_ablation_vs_controls.csv,"all four studies | Hartung-Knapp-Sidik-Jonkman, modified (q not below 1)",ci_lower
+Table 4,"Repeat ablation, wider interval",2.69,repeat_ablation_vs_controls.csv,"all four studies | Hartung-Knapp-Sidik-Jonkman, modified (q not below 1)",ci_upper
+Table 4,"Repeat ablation, prosthesis groups",34.7,prosthesis_group_results.csv,repeat_main,estimate
+Table 4,"Repeat ablation, prosthesis groups",18.6,prosthesis_group_results.csv,repeat_main,ci_lower
+Table 4,"Repeat ablation, prosthesis groups",55.3,prosthesis_group_results.csv,repeat_main,ci_upper
+Table 4,Tamponade,0.46,prosthesis_group_results.csv,tamponade_main,estimate
+Table 4,Tamponade,0.03,prosthesis_group_results.csv,tamponade_main,ci_lower
+Table 4,Tamponade,6.08,prosthesis_group_results.csv,tamponade_main,ci_upper
+Table 4,Stroke or TIA,0.58,prosthesis_group_results.csv,stroke_main,estimate
+Table 4,Stroke or TIA,0.15,prosthesis_group_results.csv,stroke_main,ci_lower
+Table 4,Stroke or TIA,2.29,prosthesis_group_results.csv,stroke_main,ci_upper
+Table 4,Entrapment,0.94,prosthesis_group_results.csv,entrapment_main,exact_one_sided_upper
+Table 4,"Entrapment, with two excluded reports",1.58,entrapment_exploratory_sets.csv,X12,exact_one_sided_upper
+"Table 4, note b",More repeat ablations per 100 patients,12,repeat_ablation_vs_controls.csv,risk ratio applied to the crude control risk | Wald interval of the risk ratio; control risk treated as fixed,estimate
+"Table 4, note b",More repeat ablations per 100 patients,4,repeat_ablation_vs_controls.csv,risk ratio applied to the crude control risk | Wald interval of the risk ratio; control risk treated as fixed,ci_lower
+"Table 4, note b",More repeat ablations per 100 patients,24,repeat_ablation_vs_controls.csv,risk ratio applied to the crude control risk | Wald interval of the risk ratio; control risk treated as fixed,ci_upper
+"Table 4, note b","More repeat ablations per 100 patients, wider interval",33,repeat_ablation_vs_controls.csv,risk ratio applied to the crude control risk | modified Hartung-Knapp-Sidik-Jonkman interval; control risk treated as fixed,ci_upper
+"Table 4, note b","More repeat ablations per 100 patients, wider interval (printed as 1 fewer)",-1,repeat_ablation_vs_controls.csv,risk ratio applied to the crude control risk | modified Hartung-Knapp-Sidik-Jonkman interval; control risk treated as fixed,ci_lower
+Figure 2,Hussein 2011,35.8,study_proportions.csv,repeat_main | Hussein 2011,percent
+Figure 2,Hussein 2011,25.4,study_proportions.csv,repeat_main | Hussein 2011,exact_lower
+Figure 2,Hussein 2011,47.2,study_proportions.csv,repeat_main | Hussein 2011,exact_upper
+Figure 2,Hussein 2011,29,study_proportions.csv,repeat_main | Hussein 2011,events
+Figure 2,Hussein 2011,81,study_proportions.csv,repeat_main | Hussein 2011,patients
+Figure 2,Lang 2005,15.4,study_proportions.csv,repeat_main | Lang 2005,percent
+Figure 2,Lang 2005,4.4,study_proportions.csv,repeat_main | Lang 2005,exact_lower
+Figure 2,Lang 2005,34.9,study_proportions.csv,repeat_main | Lang 2005,exact_upper
+Figure 2,Lang 2005,4,study_proportions.csv,repeat_main | Lang 2005,events
+Figure 2,Lang 2005,26,study_proportions.csv,repeat_main | Lang 2005,patients
+Figure 2,Deng 2015,34.5,study_proportions.csv,repeat_main | Deng 2015,percent
+Figure 2,Deng 2015,17.9,study_proportions.csv,repeat_main | Deng 2015,exact_lower
+Figure 2,Deng 2015,54.3,study_proportions.csv,repeat_main | Deng 2015,exact_upper
+Figure 2,Deng 2015,10,study_proportions.csv,repeat_main | Deng 2015,events
+Figure 2,Deng 2015,29,study_proportions.csv,repeat_main | Deng 2015,patients
+Figure 2,Bai 2014,72.5,study_proportions.csv,repeat_main | Bai 2014,percent
+Figure 2,Bai 2014,63.1,study_proportions.csv,repeat_main | Bai 2014,exact_lower
+Figure 2,Bai 2014,80.6,study_proportions.csv,repeat_main | Bai 2014,exact_upper
+Figure 2,Bai 2014,79,study_proportions.csv,repeat_main | Bai 2014,events
+Figure 2,Bai 2014,109,study_proportions.csv,repeat_main | Bai 2014,patients
+Figure 2,Cheng 2026,20.0,study_proportions.csv,repeat_main | Cheng 2026,percent
+Figure 2,Cheng 2026,10.8,study_proportions.csv,repeat_main | Cheng 2026,exact_lower
+Figure 2,Cheng 2026,32.3,study_proportions.csv,repeat_main | Cheng 2026,exact_upper
+Figure 2,Cheng 2026,12,study_proportions.csv,repeat_main | Cheng 2026,events
+Figure 2,Cheng 2026,60,study_proportions.csv,repeat_main | Cheng 2026,patients
+Figure 2,Total,34.7,prosthesis_group_results.csv,repeat_main,estimate
+Figure 2,Total,18.6,prosthesis_group_results.csv,repeat_main,ci_lower
+Figure 2,Total,55.3,prosthesis_group_results.csv,repeat_main,ci_upper
+Figure 2,Total,134,prosthesis_group_results.csv,repeat_main,events
+Figure 2,Total,305,prosthesis_group_results.csv,repeat_main,patients
+Figure 2,Heterogeneity,0.81,prosthesis_group_results.csv,repeat_main,tau2
+Figure 2,Heterogeneity,64.65,prosthesis_group_results.csv,repeat_main,lrt_chi2
+Figure 2,Heterogeneity,<0.001,prosthesis_group_results.csv,repeat_main,lrt_p
+Figure 2,Heterogeneity,89.8,prosthesis_group_results.csv,repeat_main,i2
+Figure 2,95% prediction interval,2.2,prosthesis_group_results.csv,repeat_main,prediction_lower
+Figure 2,95% prediction interval,92.7,prosthesis_group_results.csv,repeat_main,prediction_upper
+Supplementary Figure S2,Hussein 2011,0.00,study_proportions.csv,tamponade_main | Hussein 2011,percent
+Supplementary Figure S2,Hussein 2011,0.00,study_proportions.csv,tamponade_main | Hussein 2011,exact_lower
+Supplementary Figure S2,Hussein 2011,4.45,study_proportions.csv,tamponade_main | Hussein 2011,exact_upper
+Supplementary Figure S2,Hussein 2011,0,study_proportions.csv,tamponade_main | Hussein 2011,events
+Supplementary Figure S2,Hussein 2011,81,study_proportions.csv,tamponade_main | Hussein 2011,patients
+Supplementary Figure S2,Lang 2005,0.00,study_proportions.csv,tamponade_main | Lang 2005,percent
+Supplementary Figure S2,Lang 2005,0.00,study_proportions.csv,tamponade_main | Lang 2005,exact_lower
+Supplementary Figure S2,Lang 2005,12.77,study_proportions.csv,tamponade_main | Lang 2005,exact_upper
+Supplementary Figure S2,Lang 2005,0,study_proportions.csv,tamponade_main | Lang 2005,events
+Supplementary Figure S2,Lang 2005,27,study_proportions.csv,tamponade_main | Lang 2005,patients
+Supplementary Figure S2,Liu 2025,0.00,study_proportions.csv,tamponade_main | Liu 2025,percent
+Supplementary Figure S2,Liu 2025,0.00,study_proportions.csv,tamponade_main | Liu 2025,exact_lower
+Supplementary Figure S2,Liu 2025,4.25,study_proportions.csv,tamponade_main | Liu 2025,exact_upper
+Supplementary Figure S2,Liu 2025,0,study_proportions.csv,tamponade_main | Liu 2025,events
+Supplementary Figure S2,Liu 2025,85,study_proportions.csv,tamponade_main | Liu 2025,patients
+Supplementary Figure S2,Bai 2014,1.83,study_proportions.csv,tamponade_main | Bai 2014,percent
+Supplementary Figure S2,Bai 2014,0.22,study_proportions.csv,tamponade_main | Bai 2014,exact_lower
+Supplementary Figure S2,Bai 2014,6.47,study_proportions.csv,tamponade_main | Bai 2014,exact_upper
+Supplementary Figure S2,Bai 2014,2,study_proportions.csv,tamponade_main | Bai 2014,events
+Supplementary Figure S2,Bai 2014,109,study_proportions.csv,tamponade_main | Bai 2014,patients
+Supplementary Figure S2,Almorad 2022,0.00,study_proportions.csv,tamponade_main | Almorad 2022,percent
+Supplementary Figure S2,Almorad 2022,0.00,study_proportions.csv,tamponade_main | Almorad 2022,exact_lower
+Supplementary Figure S2,Almorad 2022,12.77,study_proportions.csv,tamponade_main | Almorad 2022,exact_upper
+Supplementary Figure S2,Almorad 2022,0,study_proportions.csv,tamponade_main | Almorad 2022,events
+Supplementary Figure S2,Almorad 2022,27,study_proportions.csv,tamponade_main | Almorad 2022,patients
+Supplementary Figure S2,Scacciavillani 2025,0.00,study_proportions.csv,tamponade_main | Scacciavillani 2025,percent
+Supplementary Figure S2,Scacciavillani 2025,0.00,study_proportions.csv,tamponade_main | Scacciavillani 2025,exact_lower
+Supplementary Figure S2,Scacciavillani 2025,20.59,study_proportions.csv,tamponade_main | Scacciavillani 2025,exact_upper
+Supplementary Figure S2,Scacciavillani 2025,0,study_proportions.csv,tamponade_main | Scacciavillani 2025,events
+Supplementary Figure S2,Scacciavillani 2025,16,study_proportions.csv,tamponade_main | Scacciavillani 2025,patients
+Supplementary Figure S2,Total,0.46,prosthesis_group_results.csv,tamponade_main,estimate
+Supplementary Figure S2,Total,0.03,prosthesis_group_results.csv,tamponade_main,ci_lower
+Supplementary Figure S2,Total,6.08,prosthesis_group_results.csv,tamponade_main,ci_upper
+Supplementary Figure S2,Total,2,prosthesis_group_results.csv,tamponade_main,events
+Supplementary Figure S2,Total,345,prosthesis_group_results.csv,tamponade_main,patients
+Supplementary Figure S2,Heterogeneity,0.36,prosthesis_group_results.csv,tamponade_main,tau2
+Supplementary Figure S2,Heterogeneity,4.63,prosthesis_group_results.csv,tamponade_main,lrt_chi2
+Supplementary Figure S2,Heterogeneity,0.462,prosthesis_group_results.csv,tamponade_main,lrt_p
+Supplementary Figure S2,Heterogeneity,19.1,prosthesis_group_results.csv,tamponade_main,i2
+Supplementary Figure S2,95% prediction interval,<0.01,prosthesis_group_results.csv,tamponade_main,prediction_lower
+Supplementary Figure S2,95% prediction interval,21.69,prosthesis_group_results.csv,tamponade_main,prediction_upper
+Supplementary Figure S3,Hussein 2011,0.00,study_proportions.csv,stroke_main | Hussein 2011,percent
+Supplementary Figure S3,Hussein 2011,0.00,study_proportions.csv,stroke_main | Hussein 2011,exact_lower
+Supplementary Figure S3,Hussein 2011,4.45,study_proportions.csv,stroke_main | Hussein 2011,exact_upper
+Supplementary Figure S3,Hussein 2011,0,study_proportions.csv,stroke_main | Hussein 2011,events
+Supplementary Figure S3,Hussein 2011,81,study_proportions.csv,stroke_main | Hussein 2011,patients
+Supplementary Figure S3,Lang 2005,3.70,study_proportions.csv,stroke_main | Lang 2005,percent
+Supplementary Figure S3,Lang 2005,0.09,study_proportions.csv,stroke_main | Lang 2005,exact_lower
+Supplementary Figure S3,Lang 2005,18.97,study_proportions.csv,stroke_main | Lang 2005,exact_upper
+Supplementary Figure S3,Lang 2005,1,study_proportions.csv,stroke_main | Lang 2005,events
+Supplementary Figure S3,Lang 2005,27,study_proportions.csv,stroke_main | Lang 2005,patients
+Supplementary Figure S3,Liu 2025,1.18,study_proportions.csv,stroke_main | Liu 2025,percent
+Supplementary Figure S3,Liu 2025,0.03,study_proportions.csv,stroke_main | Liu 2025,exact_lower
+Supplementary Figure S3,Liu 2025,6.38,study_proportions.csv,stroke_main | Liu 2025,exact_upper
+Supplementary Figure S3,Liu 2025,1,study_proportions.csv,stroke_main | Liu 2025,events
+Supplementary Figure S3,Liu 2025,85,study_proportions.csv,stroke_main | Liu 2025,patients
+Supplementary Figure S3,Bai 2014,0.00,study_proportions.csv,stroke_main | Bai 2014,percent
+Supplementary Figure S3,Bai 2014,0.00,study_proportions.csv,stroke_main | Bai 2014,exact_lower
+Supplementary Figure S3,Bai 2014,3.33,study_proportions.csv,stroke_main | Bai 2014,exact_upper
+Supplementary Figure S3,Bai 2014,0,study_proportions.csv,stroke_main | Bai 2014,events
+Supplementary Figure S3,Bai 2014,109,study_proportions.csv,stroke_main | Bai 2014,patients
+Supplementary Figure S3,Almorad 2022,0.00,study_proportions.csv,stroke_main | Almorad 2022,percent
+Supplementary Figure S3,Almorad 2022,0.00,study_proportions.csv,stroke_main | Almorad 2022,exact_lower
+Supplementary Figure S3,Almorad 2022,12.77,study_proportions.csv,stroke_main | Almorad 2022,exact_upper
+Supplementary Figure S3,Almorad 2022,0,study_proportions.csv,stroke_main | Almorad 2022,events
+Supplementary Figure S3,Almorad 2022,27,study_proportions.csv,stroke_main | Almorad 2022,patients
+Supplementary Figure S3,Scacciavillani 2025,0.00,study_proportions.csv,stroke_main | Scacciavillani 2025,percent
+Supplementary Figure S3,Scacciavillani 2025,0.00,study_proportions.csv,stroke_main | Scacciavillani 2025,exact_lower
+Supplementary Figure S3,Scacciavillani 2025,20.59,study_proportions.csv,stroke_main | Scacciavillani 2025,exact_upper
+Supplementary Figure S3,Scacciavillani 2025,0,study_proportions.csv,stroke_main | Scacciavillani 2025,events
+Supplementary Figure S3,Scacciavillani 2025,16,study_proportions.csv,stroke_main | Scacciavillani 2025,patients
+Supplementary Figure S3,Total,0.58,prosthesis_group_results.csv,stroke_main,estimate
+Supplementary Figure S3,Total,0.15,prosthesis_group_results.csv,stroke_main,ci_lower
+Supplementary Figure S3,Total,2.29,prosthesis_group_results.csv,stroke_main,ci_upper
+Supplementary Figure S3,Total,2,prosthesis_group_results.csv,stroke_main,events
+Supplementary Figure S3,Total,345,prosthesis_group_results.csv,stroke_main,patients
+Supplementary Figure S3,Heterogeneity,0.00,prosthesis_group_results.csv,stroke_main,tau2
+Supplementary Figure S3,Heterogeneity,5.16,prosthesis_group_results.csv,stroke_main,lrt_chi2
+Supplementary Figure S3,Heterogeneity,0.396,prosthesis_group_results.csv,stroke_main,lrt_p
+Supplementary Figure S3,Heterogeneity,0.0,prosthesis_group_results.csv,stroke_main,i2
+Supplementary Figure S3,95% prediction interval,0.08,prosthesis_group_results.csv,stroke_main,prediction_lower
+Supplementary Figure S3,95% prediction interval,4.01,prosthesis_group_results.csv,stroke_main,prediction_upper
+Supplementary Figure S4,Hussein 2011,29,study_risk_ratios.csv,Hussein 2011,events_prosthesis
+Supplementary Figure S4,Hussein 2011,81,study_risk_ratios.csv,Hussein 2011,patients_prosthesis
+Supplementary Figure S4,Hussein 2011,33,study_risk_ratios.csv,Hussein 2011,events_control
+Supplementary Figure S4,Hussein 2011,162,study_risk_ratios.csv,Hussein 2011,patients_control
+Supplementary Figure S4,Hussein 2011,55.1,study_risk_ratios.csv,Hussein 2011,weight_percent
+Supplementary Figure S4,Hussein 2011,1.76,study_risk_ratios.csv,Hussein 2011,risk_ratio
+Supplementary Figure S4,Hussein 2011,1.15,study_risk_ratios.csv,Hussein 2011,ci_lower
+Supplementary Figure S4,Hussein 2011,2.68,study_risk_ratios.csv,Hussein 2011,ci_upper
+Supplementary Figure S4,Lakkireddy 2011,17,study_risk_ratios.csv,Lakkireddy 2011,events_prosthesis
+Supplementary Figure S4,Lakkireddy 2011,50,study_risk_ratios.csv,Lakkireddy 2011,patients_prosthesis
+Supplementary Figure S4,Lakkireddy 2011,10,study_risk_ratios.csv,Lakkireddy 2011,events_control
+Supplementary Figure S4,Lakkireddy 2011,50,study_risk_ratios.csv,Lakkireddy 2011,patients_control
+Supplementary Figure S4,Lakkireddy 2011,21.5,study_risk_ratios.csv,Lakkireddy 2011,weight_percent
+Supplementary Figure S4,Lakkireddy 2011,1.70,study_risk_ratios.csv,Lakkireddy 2011,risk_ratio
+Supplementary Figure S4,Lakkireddy 2011,0.87,study_risk_ratios.csv,Lakkireddy 2011,ci_lower
+Supplementary Figure S4,Lakkireddy 2011,3.34,study_risk_ratios.csv,Lakkireddy 2011,ci_upper
+Supplementary Figure S4,Lang 2005,4,study_risk_ratios.csv,Lang 2005,events_prosthesis
+Supplementary Figure S4,Lang 2005,26,study_risk_ratios.csv,Lang 2005,patients_prosthesis
+Supplementary Figure S4,Lang 2005,6,study_risk_ratios.csv,Lang 2005,events_control
+Supplementary Figure S4,Lang 2005,52,study_risk_ratios.csv,Lang 2005,patients_control
+Supplementary Figure S4,Lang 2005,7.1,study_risk_ratios.csv,Lang 2005,weight_percent
+Supplementary Figure S4,Lang 2005,1.33,study_risk_ratios.csv,Lang 2005,risk_ratio
+Supplementary Figure S4,Lang 2005,0.41,study_risk_ratios.csv,Lang 2005,ci_lower
+Supplementary Figure S4,Lang 2005,4.31,study_risk_ratios.csv,Lang 2005,ci_upper
+Supplementary Figure S4,Deng 2015,10,study_risk_ratios.csv,Deng 2015,events_prosthesis
+Supplementary Figure S4,Deng 2015,29,study_risk_ratios.csv,Deng 2015,patients_prosthesis
+Supplementary Figure S4,Deng 2015,8,study_risk_ratios.csv,Deng 2015,events_control
+Supplementary Figure S4,Deng 2015,29,study_risk_ratios.csv,Deng 2015,patients_control
+Supplementary Figure S4,Deng 2015,16.3,study_risk_ratios.csv,Deng 2015,weight_percent
+Supplementary Figure S4,Deng 2015,1.25,study_risk_ratios.csv,Deng 2015,risk_ratio
+Supplementary Figure S4,Deng 2015,0.58,study_risk_ratios.csv,Deng 2015,ci_lower
+Supplementary Figure S4,Deng 2015,2.71,study_risk_ratios.csv,Deng 2015,ci_upper
+Supplementary Figure S4,Total,60,repeat_ablation_vs_controls.csv,"all four studies | inverse variance, REML, Wald",events_prosthesis
+Supplementary Figure S4,Total,186,repeat_ablation_vs_controls.csv,"all four studies | inverse variance, REML, Wald",patients_prosthesis
+Supplementary Figure S4,Total,57,repeat_ablation_vs_controls.csv,"all four studies | inverse variance, REML, Wald",events_control
+Supplementary Figure S4,Total,293,repeat_ablation_vs_controls.csv,"all four studies | inverse variance, REML, Wald",patients_control
+Supplementary Figure S4,Total,1.62,repeat_ablation_vs_controls.csv,"all four studies | inverse variance, REML, Wald",estimate
+Supplementary Figure S4,Total,1.18,repeat_ablation_vs_controls.csv,"all four studies | inverse variance, REML, Wald",ci_lower
+Supplementary Figure S4,Total,2.21,repeat_ablation_vs_controls.csv,"all four studies | inverse variance, REML, Wald",ci_upper

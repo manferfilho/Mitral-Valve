@@ -1,0 +1,29 @@
+set,description,studies_added,events_added,patients_added
+X01,"Liu 2010 only, 1 event",1,1,34
+X02,"Liu 2010 only, 1 event",1,1,42
+X03,"Liu 2010 only, 1 event",1,1,44
+X04,"Liu 2010 only, 1 event",1,1,49
+X05,"Liu 2010 only, 1 event",1,1,50
+X06,"Liu 2010 only, 1 event",1,1,53
+X07,"Wang 2009 only, 1 event",1,1,44
+X08,"Wang 2009 only, 1 event",1,1,47
+X09,"Wang 2009 only, 1 event",1,1,51
+X10,"Wang 2009 and Liu 2010, 1 shared event",2,1,34
+X11,"Wang 2009 and Liu 2010, 1 shared event",2,1,53
+X12,"Wang 2009 and Liu 2010, 2 events",2,2,78
+X13,"Wang 2009 and Liu 2010, 2 events",2,2,89
+X14,"Wang 2009 and Liu 2010, 2 events",2,2,100
+X15,"Wang 2009 and Liu 2010, 2 events",2,2,104
+X16,"Enriquez 2017 only, no event inferred (0 of 20)",1,0,20
+X17,"Enriquez 2017 only, no event inferred (0 of 21)",1,0,21
+X18,"Enriquez 2017 (0 of 20) plus Wang 2009 and Liu 2010, 2 events",3,2,98
+X19,"Enriquez 2017 (0 of 20) plus Wang 2009 and Liu 2010, 2 events",3,2,120
+X20,"Enriquez 2017 (0 of 20) plus Wang 2009 and Liu 2010, 2 events",3,2,124
+X21,"Enriquez 2017 (0 of 20) plus Wang 2009 and Liu 2010, 1 shared event",3,1,54
+X22,"Enriquez 2017 (0 of 20) plus Wang 2009 and Liu 2010, 1 shared event",3,1,73
+X23,Enriquez 2017 worst case (1 of 21 assumed),1,1,21
+X24,"Enriquez 2017 worst case (1 of 21 assumed) plus Wang 2009 and Liu 2010, 1 shared event",3,2,55
+X25,"Enriquez 2017 worst case (1 of 21 assumed) plus Wang 2009 and Liu 2010, 1 shared event",3,2,74
+X26,"Enriquez 2017 worst case (1 of 21 assumed) plus Wang 2009 and Liu 2010, 2 events",3,3,99
+X27,"Enriquez 2017 worst case (1 of 21 assumed) plus Wang 2009 and Liu 2010, 2 events",3,3,121
+X28,"Enriquez 2017 worst case (1 of 21 assumed) plus Wang 2009 and Liu 2010, 2 events",3,3,125

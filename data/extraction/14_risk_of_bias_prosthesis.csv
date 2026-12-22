@@ -1,0 +1,45 @@
+study,result,use,Q1,Q2,Q3,Q4,Q5,Q6,Q7,Q8,Q9,Q10,S1,S2
+Hussein 2011,Hussein 2011: repeat ablation,main result,Y,Y,Y,Y,Y,Y,Y,Y,Y,Y,Y,Y
+Hussein 2011,Hussein 2011: tamponade or effusion,main result,Y,Y,Y,Y,Y,Y,Y,Y,Y,Y,Y,Y
+Hussein 2011,Hussein 2011: stroke or TIA,main result,Y,Y,Y,Y,Y,Y,Y,Y,Y,Y,U,Y
+Hussein 2011,Hussein 2011: entrapment,main result,Y,Y,Y,Y,Y,Y,Y,Y,Y,Y,Y,Y
+Lakkireddy 2011,Lakkireddy 2011: repeat ablation,main result,Y,U,U,Y,Y,Y,Y,N,Y,Y,Y,Y
+Lakkireddy 2011,Lakkireddy 2011: tamponade or effusion,main result,Y,U,U,Y,Y,Y,Y,Y,Y,Y,U,Y
+Lakkireddy 2011,Lakkireddy 2011: entrapment,main result,Y,U,U,Y,Y,Y,Y,Y,Y,Y,N,Y
+Lang 2005,Lang 2005: freedom at the planned time point,main result,Y,U,U,U,N,Y,Y,Y,Y,Y,U,U
+Lang 2005,Lang 2005: repeat ablation,main result,Y,U,U,U,N,Y,Y,Y,Y,U,Y,U
+Lang 2005,Lang 2005: tamponade or effusion,main result,Y,U,U,U,N,Y,Y,U,Y,NA,U,Y
+Lang 2005,Lang 2005: stroke or TIA,main result,Y,U,U,U,N,Y,Y,Y,Y,Y,U,U
+Deng 2015,Deng 2015: repeat ablation,main result,Y,Y,Y,Y,Y,Y,Y,Y,Y,N,Y,Y
+Liu 2025,Liu 2025: tamponade or effusion,main result,Y,U,U,Y,N,Y,Y,U,Y,NA,N,Y
+Liu 2025,Liu 2025: stroke or TIA,main result,Y,U,U,Y,N,Y,Y,Y,Y,Y,U,Y
+Liu 2025,Liu 2025: entrapment,main result,Y,U,U,Y,N,Y,Y,Y,Y,Y,N,Y
+Bai 2014,Bai 2014: freedom at the planned time point,main result,Y,U,U,Y,Y,Y,Y,Y,Y,Y,Y,U
+Bai 2014,Bai 2014: repeat ablation,main result,Y,U,U,Y,Y,Y,Y,Y,Y,N,Y,U
+Bai 2014,Bai 2014: tamponade or effusion,main result,Y,U,U,Y,Y,Y,Y,N,Y,Y,U,Y
+Bai 2014,Bai 2014: stroke or TIA,main result,Y,U,U,Y,Y,Y,Y,Y,Y,NA,U,Y
+Bai 2014,Bai 2014: entrapment,main result,Y,U,U,Y,Y,Y,Y,Y,Y,Y,U,Y
+Cheng 2026,Cheng 2026: repeat ablation,main result,Y,Y,Y,Y,N,Y,Y,Y,Y,N,U,U
+Cheng 2026,Cheng 2026: tamponade or effusion (checks only),sensitivity analyses only,Y,Y,Y,Y,N,Y,Y,Y,Y,Y,U,U
+Cheng 2026,Cheng 2026: entrapment (checks only),sensitivity analyses only,Y,Y,Y,Y,N,Y,Y,Y,Y,Y,N,U
+Cheng 2026,Cheng 2026: vascular access (described in words),described in words,Y,Y,Y,Y,N,Y,Y,Y,Y,Y,U,U
+Cheng 2026,"Cheng 2026: freedom, not at the planned time point (described in words)",described in words,Y,Y,Y,Y,N,Y,Y,Y,Y,N,Y,U
+Almorad 2022,Almorad 2022: tamponade or effusion,main result,Y,U,U,Y,U,N,N,Y,Y,NA,U,Y
+Almorad 2022,Almorad 2022: stroke or TIA,main result,Y,U,U,Y,U,N,N,Y,Y,NA,U,Y
+Almorad 2022,Almorad 2022: entrapment,main result,Y,U,U,Y,U,N,N,Y,Y,Y,U,Y
+Scacciavillani 2025,Scacciavillani 2025: tamponade or effusion,main result,Y,Y,Y,Y,Y,Y,Y,Y,Y,Y,Y,Y
+Scacciavillani 2025,Scacciavillani 2025: stroke or TIA,main result,Y,Y,Y,Y,Y,Y,Y,Y,Y,Y,Y,Y
+Scacciavillani 2025,Scacciavillani 2025: entrapment,main result,Y,Y,Y,Y,Y,Y,Y,Y,Y,Y,U,Y
+Scacciavillani 2025,Scacciavillani 2025: vascular access,main result,Y,Y,Y,Y,Y,Y,Y,Y,Y,Y,Y,Y
+Derejko 2013,Derejko 2013: efficacy (described in words),described in words,U,Y,Y,U,U,Y,Y,Y,U,N,Y,Y
+Derejko 2013,Derejko 2013: safety (described in words),described in words,U,Y,Y,U,U,Y,Y,Y,U,Y,Y,Y
+Enriquez 2017,Enriquez 2017: efficacy (described in words),described in words,Y,Y,Y,Y,Y,Y,Y,Y,Y,Y,U,U
+Enriquez 2017,Enriquez 2017: safety (described in words),described in words,Y,Y,Y,Y,Y,Y,Y,Y,Y,Y,U,Y
+Gardziejczyk 2024,Gardziejczyk 2024: efficacy (described in words),described in words,U,U,U,U,U,N,N,Y,U,N,U,N
+Gardziejczyk 2024,Gardziejczyk 2024: safety (described in words),described in words,U,U,U,U,U,N,N,Y,U,Y,U,Y
+Orczykowski 2021,Orczykowski 2021: efficacy (described in words),described in words,Y,U,U,Y,U,Y,Y,Y,U,U,U,U
+Orczykowski 2021,Orczykowski 2021: safety (described in words),described in words,Y,U,U,Y,U,Y,Y,Y,U,Y,U,Y
+Li 2023,Li 2023: efficacy (described in words),described in words,Y,U,U,Y,N,N,N,N,Y,N,Y,N
+Li 2023,Li 2023: safety (described in words),described in words,Y,U,U,Y,N,N,N,N,Y,U,U,Y
+Long 2010,Long 2010: efficacy (described in words),described in words,Y,U,U,U,U,Y,N,N,U,U,Y,Y
+Long 2010,Long 2010: safety (described in words),described in words,Y,U,U,U,U,Y,N,N,U,NA,N,U

@@ -1,0 +1,21 @@
+"study","result","planned_time_point","group","who_is_counted","free_of_recurrence","patients","percent","exact_lower","exact_upper"
+"Bai 2014","12 months after one procedure","yes","prosthesis","all 109 patients",46,109,42.2018348623853,32.8016371428103,52.0366368872358
+"Bai 2014","end of follow-up, after one procedure","no","prosthesis","all 109 patients",30,109,27.5229357798165,,
+"Lang 2005","end of follow-up, planned 12 months after the blanking period","yes","prosthesis","26 completed ablations",19,26,73.0769230769231,,
+"Lang 2005","end of follow-up, planned 12 months after the blanking period","yes","control","all 52 patients",39,52,75,,
+"Hussein 2011","24 months after one procedure","no","prosthesis","all 81 patients",41,81,50.6172839506173,39.2716549655924,61.9164501236046
+"Hussein 2011","last follow-up, repeat ablations included","no","prosthesis","all 81 patients",56,81,69.1358024691358,,
+"Deng 2015","after one procedure","no","prosthesis","all 29 patients",18,29,62.0689655172414,42.2604640664401,79.3131300513493
+"Deng 2015","after one procedure","no","control","all 29 patients",20,29,68.9655172413793,49.167664619001,84.7154060391368
+"Deng 2015","after the last procedure","no","prosthesis","all 29 patients",22,29,75.8620689655172,,
+"Deng 2015","after the last procedure","no","control","all 29 patients",23,29,79.3103448275862,,
+"Lakkireddy 2011","12 months, repeat ablations included","no","prosthesis","all 50 patients (45 with a mitral prosthesis)",40,50,80,66.2816891616512,89.9697762527429
+"Lakkireddy 2011","12 months, repeat ablations included","no","control","all 50 patients",41,50,82,68.563058871435,91.4237921890336
+"Almorad 2022","after one procedure","no","prosthesis","all 60 patients (27 with a mechanical valve, 33 with a repair)",19,60,31.6666666666667,20.2575507118972,44.9559687764052
+"Almorad 2022","after one procedure, off antiarrhythmic drugs","no","prosthesis","all 60 patients (27 with a mechanical valve, 33 with a repair)",9,60,15,7.09561952570912,26.5740447757295
+"Almorad 2022","after one procedure","no","control","all 60 patients",24,60,40,,
+"Scacciavillani 2025","mean follow-up","no","prosthesis","all 30 patients (16 with a mitral prosthesis)",23,30,76.6666666666667,57.716347702178,90.066213504198
+"Derejko 2013","end of follow-up","no","prosthesis","the 6 with mitral valve replacement, of 14",5,6,83.3333333333333,,
+"Gardziejczyk 2024","median follow-up, whole series","no","prosthesis","all 14 patients (10 with a mitral prosthesis)",11,14,78.5714285714286,,
+"Gardziejczyk 2024","median follow-up, mitral prosthesis","no","prosthesis","the 10 with a mitral prosthesis, of 14",7,10,70,,
+"Orczykowski 2021","mean follow-up","no","prosthesis","all 9 patients",7,9,77.7777777777778,,

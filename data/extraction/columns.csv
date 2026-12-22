@@ -1,0 +1,155 @@
+form,column,meaning
+01_studies,study,First author and year. The key that links all forms.
+01_studies,reference,Reference as in the article.
+01_studies,pmid,PubMed identifier (checked in PubMed on 22 December 2026).
+01_studies,doi,Digital object identifier.
+01_studies,type_of_report,"Full article, research letter or conference abstract."
+01_studies,country,Country of the centers.
+01_studies,design,"Design and number of centers, as the report states them."
+01_studies,prosthesis_group,The group of the report whose results were extracted.
+01_studies,n_prosthesis_group,Patients in that group.
+01_studies,n_mechanical_mitral,Patients of the group with a mechanical mitral valve.
+01_studies,mechanical_mitral_percent,"Their share of the group, in percent."
+01_studies,control_group,"Control group of the report, if any."
+01_studies,n_control_group,Patients in the control group.
+01_studies,use_in_review,"standard: at least 80% of the group had a mechanical mitral valve; mixed: less than 80%, so only the patients with a mechanical mitral valve were counted, and only for safety outcomes; words only: described in words, adds no count to a pooled result."
+01_studies,may_share_patients_with,Report that probably (Bai and Lakkireddy; Liu and Cheng) or possibly (Gardziejczyk and Scacciavillani) includes some of the same patients.
+01_studies,note,Remarks.
+02_characteristics,study,Study key.
+02_characteristics,age_prosthesis,"Age, years (mean or median, as reported), prosthesis group."
+02_characteristics,age_control,"The same, control group (none: no control group)."
+02_characteristics,men_percent_prosthesis,"Men, %; calculated from counts or from the percentage of women where the report gives no percentage of men."
+02_characteristics,men_percent_control,"The same, control group."
+02_characteristics,paroxysmal_af_percent_prosthesis,"Paroxysmal atrial fibrillation, %."
+02_characteristics,paroxysmal_af_percent_control,"The same, control group."
+02_characteristics,left_atrial_measure,"What was measured: diameter, area or volume index."
+02_characteristics,left_atrial_unit,"Unit of the measure, as printed."
+02_characteristics,left_atrial_prosthesis,"Left atrial size, prosthesis group."
+02_characteristics,left_atrial_control,"The same, control group."
+02_characteristics,energy,"Ablation energy (RF, radiofrequency)."
+02_characteristics,follow_up_months_prosthesis,Follow-up in months.
+02_characteristics,follow_up_months_control,"The same, control group."
+02_characteristics,follow_up_type,"Mean, median, or the fixed window over which the study counted recurrence."
+02_characteristics,blanking_months,"Blanking period after ablation, in months."
+02_characteristics,rhythm_monitoring,How rhythm was monitored.
+02_characteristics,periprocedural_anticoagulation,"Anticoagulation around the procedure (VKA, vitamin K antagonist; DOAC, direct oral anticoagulant)."
+02_characteristics,left_atrial_access,Route to the left atrium.
+02_characteristics,note,Remarks.
+03_comparison_groups,study,Study key (the 7 studies with a control group).
+03_comparison_groups,population_prosthesis,"Prosthesis group, as described in the report."
+03_comparison_groups,population_control,"Control group, as described in the report."
+03_comparison_groups,age_prosthesis,"Age in years, mean ± SD."
+03_comparison_groups,age_control,"The same, control group."
+03_comparison_groups,sex_prosthesis,"Sex, as reported."
+03_comparison_groups,sex_control,"The same, control group."
+03_comparison_groups,af_type_prosthesis,"Type of atrial fibrillation, as reported."
+03_comparison_groups,af_type_control,"The same, control group."
+03_comparison_groups,follow_up_prosthesis,Follow-up as reported (mean with range for Lang; median for Liu and Almorad; mean ± SD for Deng and Long; study window for Hussein and Lakkireddy).
+03_comparison_groups,follow_up_control,"The same, control group."
+04_comparison_comorbidities,study,Study key.
+04_comparison_comorbidities,variable,"Clinical variable (LVEF, left ventricular ejection fraction; BMI, body mass index)."
+04_comparison_comorbidities,prosthesis_group,"Value printed for the prosthesis group: count with percentage, percentage, or mean ± SD."
+04_comparison_comorbidities,control_group,Value printed for the control group.
+04_comparison_comorbidities,p_value,P value printed in the report.
+04_comparison_comorbidities,note,Remarks.
+05_anticoagulation_and_devices,study,Study key.
+05_anticoagulation_and_devices,inr_strategy,Vitamin K antagonist around the procedure and INR (international normalized ratio).
+05_anticoagulation_and_devices,act_target_seconds,"Target activated clotting time during the procedure, seconds."
+05_anticoagulation_and_devices,thrombus_imaging,"Imaging for left atrial thrombus before the procedure (TEE, transesophageal echocardiography; ICE, intracardiac echocardiography)."
+05_anticoagulation_and_devices,mitral_disease,"Cause of the mitral disease (MR, regurgitation; MS, stenosis)."
+05_anticoagulation_and_devices,prosthesis_model,Make and model of the prostheses.
+05_anticoagulation_and_devices,ablation_catheter,Make and model of the ablation catheter.
+05_anticoagulation_and_devices,left_atrial_size,"Left atrial size as reported, mean ± SD."
+05_anticoagulation_and_devices,earlier_surgical_af_ablation,Surgical ablation of atrial fibrillation (Maze or similar) before the catheter procedure. Counts refer to the population named in the cell.
+05_anticoagulation_and_devices,earlier_appendage_surgery,Surgical closure or resection of the left atrial appendage before the catheter procedure.
+06_procedures_and_rhythm,study,Study key.
+06_procedures_and_rhythm,population,"Population the row describes, unless a cell names another one."
+06_procedures_and_rhythm,presenting_rhythm,"Rhythm at the start of the procedure (AF, atrial fibrillation; AFL, atrial flutter; AT, atrial tachycardia)."
+06_procedures_and_rhythm,ablation_targets,"What was ablated (PVI, pulmonary vein isolation; PVAI, antrum isolation; CTI, cavotricuspid isthmus; MI, mitral isthmus; CFAE, complex fractionated electrograms; SVC, superior vena cava)."
+06_procedures_and_rhythm,recurrent_rhythm,Type of arrhythmia at recurrence.
+06_procedures_and_rhythm,mapping_catheter,Mapping catheter named in the report.
+06_procedures_and_rhythm,mapping_system,Three-dimensional mapping system.
+06_procedures_and_rhythm,intracardiac_echo,Use of intracardiac echocardiography.
+06_procedures_and_rhythm,antiarrhythmic_drugs_after_blanking,Policy on antiarrhythmic drugs (AAD) after the blanking period.
+06_procedures_and_rhythm,cardioversion_after_blanking,Cardioversion after the blanking period.
+06_procedures_and_rhythm,counted_free_while_on_drugs,Whether patients still on antiarrhythmic drugs were counted as free of arrhythmia.
+06_procedures_and_rhythm,procedures_behind_main_result,Number of procedures behind the main success figure of the report.
+06_procedures_and_rhythm,surgery_to_ablation_interval,"Time from valve surgery to catheter ablation, as reported."
+06_procedures_and_rhythm,interval_population,Population that interval describes.
+06_procedures_and_rhythm,strategy_prosthesis_and_controls,"For the 7 studies with controls: ablation strategy in the prosthesis group, then in the controls."
+06_procedures_and_rhythm,monitoring_protocol_comparisons,"For the 7 studies with controls: monitoring protocol, the same in both groups."
+07_valve_assessment,study,Study key.
+07_valve_assessment,assessment_described,"How the prosthetic valve was checked around the ablation (TTE, transthoracic echocardiography). An assessment described is not a result reported."
+07_valve_assessment,valve_result,What the report says about valve damage or function after ablation.
+08_outcome_counts,outcome,"repeat_ablation: patients with at least one repeat ablation; tamponade_or_effusion: cardiac tamponade, or pericardial effusion that needed drainage or surgery; stroke_or_tia: stroke or transient ischemic attack; catheter_entrapment: catheter trapped in the prosthesis; vascular_access_complication; early_or_procedure_related_death. Safety outcomes are those of the early period of each report: procedure, hospital stay, or up to one month."
+08_outcome_counts,study,Study key.
+08_outcome_counts,group,"prosthesis or control. Liu 2025 has no control row, because its comparison group had a bioprosthetic valve."
+08_outcome_counts,who_is_counted,Patients behind the denominator.
+08_outcome_counts,events,Patients with the event. NR: not reported (not zero).
+08_outcome_counts,patients,Denominator.
+08_outcome_counts,how_obtained,"reported: the count is printed for these patients, or the report states that they had no such event; calculated: sum, difference or percentage of printed numbers; inferred: no event counted because a statement on a whole group, or a complete list of complications, covers it; not reported."
+08_outcome_counts,place_in_report,"Journal page, with the page of the PDF in brackets when it differs."
+08_outcome_counts,note,What the count includes and how it was obtained.
+09_efficacy_results,study,Study key.
+09_efficacy_results,kind_of_result,How the result relates to the planned time point (6 to 12 months after the blanking period) and to the population of the review.
+09_efficacy_results,reported_result,"Freedom from, or recurrence of, atrial arrhythmia. Exact 95% confidence intervals were calculated from the printed counts (form 10)."
+09_efficacy_results,time_and_blanking,Time of the result and blanking period.
+09_efficacy_results,procedure_and_comments,"Number of procedures, antiarrhythmic drugs (AAD) and remarks."
+09_efficacy_results,recurrence_threshold,Shortest duration counted as a recurrence.
+10_efficacy_counts,study,Study key.
+10_efficacy_counts,result,Which result of the report the row holds.
+10_efficacy_counts,planned_time_point,"yes: result at the planned time point of the review, 6 to 12 months after the blanking period."
+10_efficacy_counts,group,"prosthesis, control, or bioprosthetic valve group (Liu 2025)."
+10_efficacy_counts,who_is_counted,Patients behind the denominator.
+10_efficacy_counts,free_of_recurrence,Patients free of recurrence. NR: no count in the report; percentages were not turned into counts.
+10_efficacy_counts,patients,Denominator.
+10_efficacy_counts,as_printed,"What the report prints, for patients free of recurrence or with a recurrence."
+10_efficacy_counts,time_point,Time of the result and blanking period.
+10_efficacy_counts,procedures,Procedures per patient behind the result.
+10_efficacy_counts,antiarrhythmic_drugs,Whether the result was counted off antiarrhythmic drugs.
+10_efficacy_counts,how_obtained,As in form 08.
+10_efficacy_counts,place_in_report,As in form 08.
+10_efficacy_counts,exact_interval,yes: an exact 95% confidence interval is calculated by code/03_exact_intervals.R.
+10_efficacy_counts,note,Remarks.
+11_safety_in_words,study,Study key.
+11_safety_in_words,population,Patients the statement covers.
+11_safety_in_words,statement,Safety events or statements that enter no count of form 08.
+11_safety_in_words,place_in_report,As in form 08.
+11_safety_in_words,note,Remarks.
+12_within_study_associations,study,Study key.
+12_within_study_associations,comparison,Comparison or predictor of recurrence.
+12_within_study_associations,hazard_ratio,Hazard ratio printed in the report.
+12_within_study_associations,ci_lower,Lower limit of its 95% confidence interval.
+12_within_study_associations,ci_upper,Upper limit.
+12_within_study_associations,p_value,P value printed in the report.
+12_within_study_associations,adjusted_for,Variables in the model.
+12_within_study_associations,place_in_report,As in form 08.
+13_risk_of_bias_comparisons,study,Study key.
+13_risk_of_bias_comparisons,result,"Comparison or association that was rated, with the mark used in Supplementary Figure S1."
+13_risk_of_bias_comparisons,use,How the result is used in the review.
+13_risk_of_bias_comparisons,Q1,"Y, yes; N, no; U, unclear; NA, not applicable. Item 1 of the revised JBI checklist for cohort studies (2025): groups similar and recruited from the same population."
+13_risk_of_bias_comparisons,Q2,"Y, yes; N, no; U, unclear; NA, not applicable. Item 2 of the revised JBI checklist for cohort studies (2025): exposure measured in the same way in both groups."
+13_risk_of_bias_comparisons,Q3,"Y, yes; N, no; U, unclear; NA, not applicable. Item 3 of the revised JBI checklist for cohort studies (2025): exposure measured in a valid and reliable way."
+13_risk_of_bias_comparisons,Q4,"Y, yes; N, no; U, unclear; NA, not applicable. Item 4 of the revised JBI checklist for cohort studies (2025): confounders identified."
+13_risk_of_bias_comparisons,Q5,"Y, yes; N, no; U, unclear; NA, not applicable. Item 5 of the revised JBI checklist for cohort studies (2025): confounders dealt with."
+13_risk_of_bias_comparisons,Q6,"Y, yes; N, no; U, unclear; NA, not applicable. Item 6 of the revised JBI checklist for cohort studies (2025): participants free of the outcome at the start."
+13_risk_of_bias_comparisons,Q7,"Y, yes; N, no; U, unclear; NA, not applicable. Item 7 of the revised JBI checklist for cohort studies (2025): outcome measured in a valid and reliable way."
+13_risk_of_bias_comparisons,Q8,"Y, yes; N, no; U, unclear; NA, not applicable. Item 8 of the revised JBI checklist for cohort studies (2025): follow-up reported and long enough."
+13_risk_of_bias_comparisons,Q9,"Y, yes; N, no; U, unclear; NA, not applicable. Item 9 of the revised JBI checklist for cohort studies (2025): follow-up complete, or losses described."
+13_risk_of_bias_comparisons,Q10,"Y, yes; N, no; U, unclear; NA, not applicable. Item 10 of the revised JBI checklist for cohort studies (2025): incomplete follow-up handled."
+13_risk_of_bias_comparisons,Q11,"Y, yes; N, no; U, unclear; NA, not applicable. Item 11 of the revised JBI checklist for cohort studies (2025): appropriate statistical analysis."
+14_risk_of_bias_prosthesis,study,Study key.
+14_risk_of_bias_prosthesis,result,Study and outcome that were rated.
+14_risk_of_bias_prosthesis,use,How the result is used in the review.
+14_risk_of_bias_prosthesis,Q1,"Y, yes; N, no; U, unclear; NA, not applicable. Item 1 of the JBI checklist for case series: clear inclusion criteria."
+14_risk_of_bias_prosthesis,Q2,"Y, yes; N, no; U, unclear; NA, not applicable. Item 2 of the JBI checklist for case series: condition measured in a standard, reliable way."
+14_risk_of_bias_prosthesis,Q3,"Y, yes; N, no; U, unclear; NA, not applicable. Item 3 of the JBI checklist for case series: valid identification of the condition."
+14_risk_of_bias_prosthesis,Q4,"Y, yes; N, no; U, unclear; NA, not applicable. Item 4 of the JBI checklist for case series: consecutive inclusion."
+14_risk_of_bias_prosthesis,Q5,"Y, yes; N, no; U, unclear; NA, not applicable. Item 5 of the JBI checklist for case series: complete inclusion."
+14_risk_of_bias_prosthesis,Q6,"Y, yes; N, no; U, unclear; NA, not applicable. Item 6 of the JBI checklist for case series: demographics reported."
+14_risk_of_bias_prosthesis,Q7,"Y, yes; N, no; U, unclear; NA, not applicable. Item 7 of the JBI checklist for case series: clinical information reported."
+14_risk_of_bias_prosthesis,Q8,"Y, yes; N, no; U, unclear; NA, not applicable. Item 8 of the JBI checklist for case series: outcomes or follow-up clearly reported."
+14_risk_of_bias_prosthesis,Q9,"Y, yes; N, no; U, unclear; NA, not applicable. Item 9 of the JBI checklist for case series: site information reported."
+14_risk_of_bias_prosthesis,Q10,"Y, yes; N, no; U, unclear; NA, not applicable. Item 10 of the JBI checklist for case series: appropriate statistical analysis."
+14_risk_of_bias_prosthesis,S1,"Y, yes; N, no; U, unclear; NA, not applicable. Added item: outcome defined and looked for in every patient."
+14_risk_of_bias_prosthesis,S2,"Y, yes; N, no; U, unclear; NA, not applicable. Added item: every patient followed through the time period of the outcome, or losses reported."

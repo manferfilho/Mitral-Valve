@@ -1,0 +1,23 @@
+"set","outcome","study","events","patients","percent","exact_lower","exact_upper"
+"repeat_main","repeat_ablation","Hussein 2011",29,81,35.8024691358025,25.4494788133847,47.2270185087109
+"repeat_main","repeat_ablation","Lang 2005",4,26,15.3846153846154,4.35634765389239,34.8678785535361
+"repeat_main","repeat_ablation","Deng 2015",10,29,34.4827586206897,17.9383649235112,54.3305727667943
+"repeat_main","repeat_ablation","Bai 2014",79,109,72.4770642201835,63.0957237798383,80.598198516237
+"repeat_main","repeat_ablation","Cheng 2026",12,60,20,10.7841122524362,32.3300423801291
+"tamponade_main","tamponade_or_effusion","Hussein 2011",0,81,0,0,4.45202624563218
+"tamponade_main","tamponade_or_effusion","Lang 2005",0,27,0,0,12.7702867615432
+"tamponade_main","tamponade_or_effusion","Liu 2025",0,85,0,0,4.24703399112492
+"tamponade_main","tamponade_or_effusion","Bai 2014",2,109,1.8348623853211,0.22298793156673,6.47118556100818
+"tamponade_main","tamponade_or_effusion","Almorad 2022",0,27,0,0,12.7702867615432
+"tamponade_main","tamponade_or_effusion","Scacciavillani 2025",0,16,0,0,20.5907214207823
+"stroke_main","stroke_or_tia","Hussein 2011",0,81,0,0,4.45202624563218
+"stroke_main","stroke_or_tia","Lang 2005",1,27,3.7037037037037,0.0937257091944708,18.9705617413045
+"stroke_main","stroke_or_tia","Liu 2025",1,85,1.17647058823529,0.0297812209658448,6.38128785535284
+"stroke_main","stroke_or_tia","Bai 2014",0,109,0,0,3.32766647985084
+"stroke_main","stroke_or_tia","Almorad 2022",0,27,0,0,12.7702867615432
+"stroke_main","stroke_or_tia","Scacciavillani 2025",0,16,0,0,20.5907214207823
+"entrapment_main","catheter_entrapment","Hussein 2011",0,81,0,0,4.45202624563218
+"entrapment_main","catheter_entrapment","Liu 2025",0,85,0,0,4.24703399112492
+"entrapment_main","catheter_entrapment","Bai 2014",0,109,0,0,3.32766647985084
+"entrapment_main","catheter_entrapment","Almorad 2022",0,27,0,0,12.7702867615432
+"entrapment_main","catheter_entrapment","Scacciavillani 2025",0,16,0,0,20.5907214207823

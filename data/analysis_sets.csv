@@ -1,0 +1,47 @@
+set,outcome,description,studies,events_changed,extra_intervals,shown_in
+repeat_main,repeat_ablation,Main analysis,Hussein 2011; Lang 2005; Deng 2015; Bai 2014; Cheng 2026,,yes,Main text; Figure 2; Supplementary Table S15
+repeat_no_cheng,repeat_ablation,Main analysis without Cheng 2026,Hussein 2011; Lang 2005; Deng 2015; Bai 2014,,no,Supplementary Table S15
+repeat_lower_concern,repeat_ablation,Only results with lower concern about bias,Hussein 2011; Deng 2015,,no,Supplementary Table S15
+repeat_no_hussein,repeat_ablation,Main analysis without Hussein 2011,Lang 2005; Deng 2015; Bai 2014; Cheng 2026,,no,Supplementary Table S15
+repeat_no_lang,repeat_ablation,Main analysis without Lang 2005,Hussein 2011; Deng 2015; Bai 2014; Cheng 2026,,no,Supplementary Table S15
+repeat_no_deng,repeat_ablation,Main analysis without Deng 2015,Hussein 2011; Lang 2005; Bai 2014; Cheng 2026,,no,Supplementary Table S15
+repeat_no_bai,repeat_ablation,Main analysis without Bai 2014,Hussein 2011; Lang 2005; Deng 2015; Cheng 2026,,no,Supplementary Table S15
+repeat_both_reports,repeat_ablation,With both Bai 2014 and Lakkireddy 2011,Hussein 2011; Lakkireddy 2011; Lang 2005; Deng 2015; Bai 2014; Cheng 2026,,yes,Supplementary Table S15
+repeat_both_no_cheng,repeat_ablation,"With both reports, without Cheng 2026",Hussein 2011; Lakkireddy 2011; Lang 2005; Deng 2015; Bai 2014,,no,Supplementary Table S15
+repeat_both_lower_concern,repeat_ablation,"With both reports, only results with lower concern about bias",Hussein 2011; Lakkireddy 2011; Deng 2015,,no,Supplementary Table S15
+repeat_cheng_alone,repeat_ablation,Cheng 2026 alone,Cheng 2026,,no,Supplementary Table S15
+tamponade_main,tamponade_or_effusion,Main analysis,Hussein 2011; Lang 2005; Liu 2025; Bai 2014; Almorad 2022; Scacciavillani 2025,,yes,Main text; Supplementary Figure S2; Supplementary Table S15
+tamponade_both_reports,tamponade_or_effusion,With both Bai 2014 and Lakkireddy 2011,Hussein 2011; Lakkireddy 2011; Lang 2005; Liu 2025; Bai 2014; Almorad 2022; Scacciavillani 2025,,no,Supplementary Table S15
+tamponade_both_no_almorad,tamponade_or_effusion,"With both reports, without Almorad 2022",Hussein 2011; Lakkireddy 2011; Lang 2005; Liu 2025; Bai 2014; Scacciavillani 2025,,no,Supplementary Table S15
+tamponade_bai_one_event,tamponade_or_effusion,"Main analysis, only one of the two events of Bai 2014 counted",Hussein 2011; Lang 2005; Liu 2025; Bai 2014; Almorad 2022; Scacciavillani 2025,Bai 2014=1,no,Supplementary Table S15
+tamponade_lower_concern,tamponade_or_effusion,Only results with lower concern about bias,Hussein 2011; Scacciavillani 2025,,no,Supplementary Table S15
+tamponade_cheng_for_liu,tamponade_or_effusion,Cheng 2026 in the place of Liu 2025,Hussein 2011; Lang 2005; Bai 2014; Almorad 2022; Scacciavillani 2025; Cheng 2026,,no,Supplementary Table S15
+tamponade_cheng_added,tamponade_or_effusion,Cheng 2026 added to Liu 2025 (shared patients may count twice),Hussein 2011; Lang 2005; Liu 2025; Bai 2014; Almorad 2022; Scacciavillani 2025; Cheng 2026,,no,Supplementary Table S15
+tamponade_no_hussein,tamponade_or_effusion,Main analysis without Hussein 2011,Lang 2005; Liu 2025; Bai 2014; Almorad 2022; Scacciavillani 2025,,no,not printed
+tamponade_no_lang,tamponade_or_effusion,Main analysis without Lang 2005,Hussein 2011; Liu 2025; Bai 2014; Almorad 2022; Scacciavillani 2025,,no,not printed
+tamponade_no_liu,tamponade_or_effusion,Main analysis without Liu 2025,Hussein 2011; Lang 2005; Bai 2014; Almorad 2022; Scacciavillani 2025,,no,not printed
+tamponade_no_bai,tamponade_or_effusion,Main analysis without Bai 2014,Hussein 2011; Lang 2005; Liu 2025; Almorad 2022; Scacciavillani 2025,,no,Supplementary Table S15 (continued)
+tamponade_no_almorad,tamponade_or_effusion,Main analysis without Almorad 2022,Hussein 2011; Lang 2005; Liu 2025; Bai 2014; Scacciavillani 2025,,no,not printed
+tamponade_no_scacciavillani,tamponade_or_effusion,Main analysis without Scacciavillani 2025,Hussein 2011; Lang 2005; Liu 2025; Bai 2014; Almorad 2022,,no,not printed
+tamponade_standard,tamponade_or_effusion,Without the mixed-group studies,Hussein 2011; Lang 2005; Liu 2025; Bai 2014,,no,Main text; Supplementary Table S15 (continued)
+tamponade_standard_no_bai,tamponade_or_effusion,Without the mixed-group studies and Bai 2014,Hussein 2011; Lang 2005; Liu 2025,,no,Supplementary Table S15 (continued)
+tamponade_standard_both_reports,tamponade_or_effusion,"Without the mixed-group studies, with both reports",Hussein 2011; Lakkireddy 2011; Lang 2005; Liu 2025; Bai 2014,,no,Supplementary Table S15 (continued)
+stroke_main,stroke_or_tia,Main analysis,Hussein 2011; Lang 2005; Liu 2025; Bai 2014; Almorad 2022; Scacciavillani 2025,,no,Main text; Supplementary Figure S3; Supplementary Table S15
+stroke_no_inferred_zeros,stroke_or_tia,Without the inferred zeros of Bai 2014 and Almorad 2022,Hussein 2011; Lang 2005; Liu 2025; Scacciavillani 2025,,no,Supplementary Table S15
+stroke_cheng_for_liu,stroke_or_tia,Cheng 2026 in the place of Liu 2025,Hussein 2011; Lang 2005; Bai 2014; Almorad 2022; Scacciavillani 2025; Cheng 2026,,no,Supplementary Table S15
+stroke_cheng_added,stroke_or_tia,Cheng 2026 added to Liu 2025 (shared patients may count twice),Hussein 2011; Lang 2005; Liu 2025; Bai 2014; Almorad 2022; Scacciavillani 2025; Cheng 2026,,no,Supplementary Table S15
+stroke_no_bai,stroke_or_tia,Main analysis without Bai 2014,Hussein 2011; Lang 2005; Liu 2025; Almorad 2022; Scacciavillani 2025,,no,Supplementary Table S15 (continued)
+stroke_standard,stroke_or_tia,Without the mixed-group studies,Hussein 2011; Lang 2005; Liu 2025; Bai 2014,,no,Main text; Supplementary Table S15 (continued)
+stroke_standard_no_bai,stroke_or_tia,Without the mixed-group studies and Bai 2014,Hussein 2011; Lang 2005; Liu 2025,,no,Supplementary Table S15 (continued)
+entrapment_main,catheter_entrapment,Main analysis,Hussein 2011; Liu 2025; Bai 2014; Almorad 2022; Scacciavillani 2025,,no,Main text; Supplementary Table S10; Supplementary Table S15
+entrapment_both_reports,catheter_entrapment,With both Bai 2014 and Lakkireddy 2011,Hussein 2011; Lakkireddy 2011; Liu 2025; Bai 2014; Almorad 2022; Scacciavillani 2025,,no,Supplementary Table S10; Supplementary Table S15
+entrapment_cheng_for_liu,catheter_entrapment,Cheng 2026 in the place of Liu 2025,Hussein 2011; Bai 2014; Almorad 2022; Scacciavillani 2025; Cheng 2026,,no,Supplementary Table S15
+entrapment_cheng_added,catheter_entrapment,Cheng 2026 added to Liu 2025 (shared patients may count twice),Hussein 2011; Liu 2025; Bai 2014; Almorad 2022; Scacciavillani 2025; Cheng 2026,,no,Supplementary Table S15
+entrapment_no_hussein,catheter_entrapment,Main analysis without Hussein 2011,Liu 2025; Bai 2014; Almorad 2022; Scacciavillani 2025,,no,not printed
+entrapment_no_liu,catheter_entrapment,Main analysis without Liu 2025,Hussein 2011; Bai 2014; Almorad 2022; Scacciavillani 2025,,no,not printed
+entrapment_no_bai,catheter_entrapment,Main analysis without Bai 2014,Hussein 2011; Liu 2025; Almorad 2022; Scacciavillani 2025,,no,Supplementary Table S15 (continued)
+entrapment_no_almorad,catheter_entrapment,Main analysis without Almorad 2022,Hussein 2011; Liu 2025; Bai 2014; Scacciavillani 2025,,no,not printed
+entrapment_no_scacciavillani,catheter_entrapment,Main analysis without Scacciavillani 2025,Hussein 2011; Liu 2025; Bai 2014; Almorad 2022,,no,not printed
+entrapment_standard,catheter_entrapment,Without the mixed-group studies,Hussein 2011; Liu 2025; Bai 2014,,no,Main text; Supplementary Table S15 (continued)
+entrapment_standard_no_bai,catheter_entrapment,Without the mixed-group studies and Bai 2014,Hussein 2011; Liu 2025,,no,Supplementary Table S15 (continued)
+entrapment_standard_both_reports,catheter_entrapment,"Without the mixed-group studies, with both reports",Hussein 2011; Lakkireddy 2011; Liu 2025; Bai 2014,,no,Supplementary Table S15 (continued)
