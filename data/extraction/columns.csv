@@ -83,7 +83,7 @@ form,column,meaning
 07_valve_assessment,valve_result,What the report says about valve damage or function after ablation.
 08_outcome_counts,outcome,"repeat_ablation: patients with at least one repeat ablation; tamponade_or_effusion: cardiac tamponade, or pericardial effusion that needed drainage or surgery; stroke_or_tia: stroke or transient ischemic attack; catheter_entrapment: catheter trapped in the prosthesis; vascular_access_complication; early_or_procedure_related_death. Safety outcomes are those of the early period of each report: procedure, hospital stay, or up to one month."
 08_outcome_counts,study,Study key.
-08_outcome_counts,group,"prosthesis or control. Liu 2025 has no control row, because its comparison group had a bioprosthetic valve."
+08_outcome_counts,group,"prosthesis or control. Control rows are given for the 4 studies whose controls are compared with a prosthesis group in the article (Hussein 2011, Lakkireddy 2011, Lang 2005, Deng 2015), for repeat ablation, tamponade, stroke or TIA and vascular access complications. The control groups of Liu 2025 (bioprosthetic valves), Almorad 2022 and Long 2010 (mixed groups) enter no count."
 08_outcome_counts,who_is_counted,Patients behind the denominator.
 08_outcome_counts,events,Patients with the event. NR: not reported (not zero).
 08_outcome_counts,patients,Denominator.

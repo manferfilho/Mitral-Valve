@@ -20,6 +20,7 @@ tamponade_or_effusion,Lang 2005,prosthesis,27 attempted procedures,0,27,inferred
 tamponade_or_effusion,Lang 2005,control,all 52 patients,0,52,inferred,"p. 870 (PDF p. 3), text and Table 2",The report states that controls had no procedure-related complication.
 tamponade_or_effusion,Liu 2025,prosthesis,all 85 patients,0,85,inferred,"p. 3 and p. 6, text",Complete list of complications: two pseudoaneurysms and one cerebral infarction.
 tamponade_or_effusion,Deng 2015,prosthesis,all 29 patients,NR,29,not reported,"p. 505 (PDF p. 5), text","The report says that no fatal complication such as tamponade occurred, which does not exclude nonfatal events."
+tamponade_or_effusion,Deng 2015,control,all 29 patients,NR,29,not reported,"p. 505 (PDF p. 5), text","The same statement covers both groups: no fatal complication such as tamponade, which does not exclude nonfatal events."
 tamponade_or_effusion,Bai 2014,prosthesis,all 109 patients,2,109,reported,"p. 831 (PDF p. 8), text",One tamponade and one pericardial effusion; the report says that one case needed surgery and the other pericardiocentesis. A sensitivity analysis counts the tamponade only.
 tamponade_or_effusion,Cheng 2026,prosthesis,"all 60 patients (52 mechanical, 8 bioprosthetic valves)",0,60,inferred,"p. 1902 (PDF p. 4), text",One 3-mm effusion was observed without intervention; the only other complication was one pseudoaneurysm. Used in sensitivity analyses only.
 tamponade_or_effusion,Almorad 2022,prosthesis,"the 27 with a mechanical valve, of 60",0,27,inferred,"pp. 2-3, text, and p. 5, Table 3",No major complication around the procedure in the whole group of 60. The report recorded pericardial effusion in every patient and lists one pseudoaneurysm and two groin hematomas.
@@ -27,10 +28,12 @@ tamponade_or_effusion,Scacciavillani 2025,prosthesis,"the 16 with a mitral prost
 stroke_or_tia,Hussein 2011,prosthesis,all 81 patients,0,81,reported,"pp. 600-601 (PDF pp. 5-6), text and Table 4",
 stroke_or_tia,Hussein 2011,control,all 162 patients,0,162,reported,"p. 601 (PDF p. 6), Table 4",
 stroke_or_tia,Lakkireddy 2011,prosthesis,all 50 patients (45 with a mitral prosthesis),NR,50,not reported,"p. 978 (PDF p. 4), text",One patient with a transient ischemic attack is mentioned without the group or the timing; not counted.
+stroke_or_tia,Lakkireddy 2011,control,all 50 patients,NR,50,not reported,"p. 978 (PDF p. 4), text",One patient with a transient ischemic attack is mentioned without the group or the timing; not counted.
 stroke_or_tia,Lang 2005,prosthesis,27 attempted procedures,1,27,reported,"p. 870 (PDF p. 3), text",Transient ischemic attack 8 hours after the procedure.
 stroke_or_tia,Lang 2005,control,all 52 patients,0,52,inferred,"p. 870 (PDF p. 3), text and Table 2",The report states that controls had no procedure-related complication.
 stroke_or_tia,Liu 2025,prosthesis,all 85 patients,1,85,reported,"p. 3, text",Cerebral infarction on the first day after the procedure.
 stroke_or_tia,Deng 2015,prosthesis,all 29 patients,NR,29,not reported,none,Not mentioned.
+stroke_or_tia,Deng 2015,control,all 29 patients,NR,29,not reported,none,Not mentioned.
 stroke_or_tia,Bai 2014,prosthesis,all 109 patients,0,109,inferred,"p. 831 (PDF p. 8), text",No thromboembolic complication observed and none in the list of complications. A fatal stroke three years after a second procedure is late and is not counted.
 stroke_or_tia,Cheng 2026,prosthesis,"all 60 patients (52 mechanical, 8 bioprosthetic valves)",0,60,inferred,"p. 1902 (PDF p. 4), text",Complete list of complications: one small effusion and one pseudoaneurysm. Used in sensitivity analyses only.
 stroke_or_tia,Almorad 2022,prosthesis,"the 27 with a mechanical valve, of 60",0,27,inferred,"pp. 2-3, text, and p. 5, Table 3",No major complication around the procedure in the whole group of 60. The report recorded thromboembolism in every patient and lists one pseudoaneurysm and two groin hematomas.

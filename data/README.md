@@ -13,7 +13,7 @@ The forms hold the values taken from the reports of the 15 included studies. Eac
 | `05_anticoagulation_and_devices` | 15 | study | INR strategy, target activated clotting time, imaging for thrombus, mitral disease, prosthesis and catheter models, earlier surgical ablation and appendage surgery |
 | `06_procedures_and_rhythm` | 15 | study | Presenting rhythm, ablation targets, mapping, antiarrhythmic drugs, cardioversion, time from surgery to ablation, monitoring protocols |
 | `07_valve_assessment` | 15 | study | How the prosthetic valve was checked after ablation, and what was found |
-| `08_outcome_counts` | 67 | outcome, study and group | Events and patients for repeat ablation, tamponade or pericardial effusion needing intervention, stroke or TIA, catheter entrapment, vascular access complications and early or procedure-related death, with the page of the report. **The analysis code reads this form** |
+| `08_outcome_counts` | 70 | outcome, study and group | Events and patients for repeat ablation, tamponade or pericardial effusion needing intervention, stroke or TIA, catheter entrapment, vascular access complications and early or procedure-related death, with the page of the report. **The analysis code reads this form** |
 | `09_efficacy_results` | 15 | study | Freedom from atrial arrhythmia in words: result, time point, procedures and drugs |
 | `10_efficacy_counts` | 30 | study, result and group | Freedom from atrial arrhythmia: counts and printed percentages, with the page of the report |
 | `11_safety_in_words` | 9 | statement | Safety events and statements that enter no count |
@@ -35,11 +35,17 @@ The forms hold the values taken from the reports of the 15 included studies. Eac
 | `reported` | The count is printed for these patients, or the report states that they had no such event | 28 |
 | `calculated` | Sum, difference or percentage of printed numbers | 4 |
 | `inferred` | No event counted because a statement on a whole group, or a complete list of complications, covers it | 24 |
-| `not reported` | The report gives no count; the number of events is `NR` | 11 |
+| `not reported` | The report gives no count; the number of events is `NR` | 14 |
+
+Form 08 has control rows for the 4 studies whose controls are compared with a prosthesis group in the article (Hussein 2011, Lakkireddy 2011, Lang 2005 and Deng 2015).
 
 In forms 13 and 14, `Y` is yes, `N` no, `U` unclear and `NA` not applicable.
 
 The forms hold the final values used in the article. How the data were extracted and checked is described in the article and in its Supplementary Methods.
+
+### Abbreviations
+
+AAD, antiarrhythmic drug; ACT, activated clotting time; AF, atrial fibrillation; AFL, atrial flutter; AT, atrial tachycardia; CFAE, complex fractionated atrial electrograms; CTI, cavotricuspid isthmus; DOAC, direct oral anticoagulant; ECG, electrocardiogram; ICE, intracardiac echocardiography; INR, international normalized ratio; IQR, interquartile range; JBI, Joanna Briggs Institute; LA, left atrium; LVEF, left ventricular ejection fraction; MI, mitral isthmus; MR, mitral regurgitation; MS, mitral stenosis; MV, mitral valve; MVR, mitral valve replacement; NA, not applicable; PFA, pulsed field ablation; PV, pulmonary vein; PVAI, pulmonary vein antrum isolation; PVI, pulmonary vein isolation; RF, radiofrequency; SD, standard deviation; SVC, superior vena cava; TEE, transesophageal echocardiography; TIA, transient ischemic attack; TTE, transthoracic echocardiography; VKA, vitamin K antagonist.
 
 ## `analysis_sets.csv`
 

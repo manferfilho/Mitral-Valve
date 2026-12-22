@@ -32,7 +32,7 @@ The analyses of the article were run in R 4.5.2 on Windows 11 with metafor 5.0-1
 
 ### What the code checks
 
-The last script compares the 875 numbers listed in `docs/reported_numbers.csv` with the output files, after rounding each result to the printed number of decimals. In the run of 22 December 2026 all of them agreed. With other versions of R or of the packages a result can change in its last digit. The script then lists the numbers that differ; the run does not stop.
+The last script compares the 875 numbers listed in `docs/reported_numbers.csv` with the output files, after rounding each result to the printed number of decimals. The column `row` names a row of the output file by its key columns, separated by ` | `; the key columns are listed at the top of the script. In the run of 22 December 2026 all of them agreed. With other versions of R or of the packages a result can change in its last digit. The script then lists the numbers that differ; the run does not stop.
 
 ## The scripts
 
